@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Kailua, HI | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0279655?s=gh-new-grad-healthcare-jobs-2027) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Kailua, HI | 44m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0279655?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Pharmacy Intern | MD - Thurmont | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1122991?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Pharmacy Intern | MD - Frederick | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1122987?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Pharmacy Intern | MD - Middletown | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1122985?s=gh-new-grad-healthcare-jobs-2027) |
@@ -181,7 +181,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eurofins** | Laboratory Technician l | Exeter, NH | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165369169?s=gh-new-grad-healthcare-jobs-2027) |
 | **Sanofi** | Medical Science Liaison, Hemophilia | Remote, USA | Date unknown | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/radancy-sanofi-47495089856?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Clinical Laboratory Scientist I | Marietta, GA | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165327066?s=gh-new-grad-healthcare-jobs-2027) |
-| **Eurofins** | Scientist II | Lancaster, PA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165318099?s=gh-new-grad-healthcare-jobs-2027) |
+| **Eurofins** | Scientist II | Lancaster, PA | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165318099?s=gh-new-grad-healthcare-jobs-2027) |
 | **Twitch** | Applied Scientist II, Community | San Francisco, CA | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twitch-8971851002?s=gh-new-grad-healthcare-jobs-2027) |
 | **Hims & Hers** | Manager, R&D Formulation Scientist, Sterile | Los Alamitos, California | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-hims-and-hers-37f220ce-6076-4515-ad48-930950d6ea4a?s=gh-new-grad-healthcare-jobs-2027) |
 | **Conagra Brands** | Laboratory Technician | Omaha, Nebraska | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-041468?s=gh-new-grad-healthcare-jobs-2027) |
@@ -292,7 +292,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Medtronic** | Associate Clinical Specialist | San Juan, Puerto Rico, United... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-medtronic-medtroniccareers-R77132?s=gh-new-grad-healthcare-jobs-2027) |
 | **Medtronic** | Associate Clinical Specialist, Pain Interventions - Los Angeles, CA / Pasadena, CA / Santa... | Pasadena, California, United... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-medtronic-medtroniccareers-R83281?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boston Scientific** | Clinical Specialist   Urology - UroStim   Syracuse, NY | Syracuse US-NY, United States ... | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602814062093?s=gh-new-grad-healthcare-jobs-2027) |
-| **Guidehouse** | Hospital Admissions Representative - Full time Onsite | CA, Los Angeles | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-43159?s=gh-new-grad-healthcare-jobs-2027) |
+| **Guidehouse** | Hospital Admissions Representative - Full time Onsite | CA, Los Angeles | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-43159?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Medicare Non Par Appeals Nurse Consultant - WEEKEND | CT - Work from home | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1108207?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Behavioral Health Specialist Requires LICSW LPC or LMFT | AL - Tuscaloosa | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1119765?s=gh-new-grad-healthcare-jobs-2027) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Boston, MA | Boston, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-stryker-strykercareers-R579009?s=gh-new-grad-healthcare-jobs-2027) |
@@ -373,7 +373,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Baker Hughes** | AMO EMT | TX-VICTORIA | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R162937?s=gh-new-grad-healthcare-jobs-2027) |
+| **Baker Hughes** | AMO EMT | TX-VICTORIA | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R162937?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | Pharmacy Technician | TX - Denton | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1120364?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | In-Home Physician Full Time - Durango | CO - Durango | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1120559?s=gh-new-grad-healthcare-jobs-2027) |
 | **CVS Health** | In-Home Physician Per Diem - Grand Junction | CO - Grand Junction | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1120586?s=gh-new-grad-healthcare-jobs-2027) |
@@ -393,7 +393,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | Pharmacy Technician | Charlottesville, VA, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-259689?s=gh-new-grad-healthcare-jobs-2027) |
 | **BillionToOne** | Development Associate, Oncology | Menlo Park, CA | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-billiontoone-4761093005?s=gh-new-grad-healthcare-jobs-2027) |
 | **AbbVie** | Practice Development Manager | Boston, MA | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017261406?s=gh-new-grad-healthcare-jobs-2027) |
-| **Eurofins** | Biologics Environmental Monitoring Specialist | Wilmington, DE | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165318049?s=gh-new-grad-healthcare-jobs-2027) |
+| **Eurofins** | Biologics Environmental Monitoring Specialist | Wilmington, DE | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000165318049?s=gh-new-grad-healthcare-jobs-2027) |
 | **AbbVie** | District Manager, GI Care - Jersey City, NJ | Jersey City, NJ | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-AbbVie-3743990017255736?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wellmark, Inc.** | Commercial Value-Based Network Coordinator | Des Moines, IA | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-WellmarkInc-744000165308319?s=gh-new-grad-healthcare-jobs-2027) |
 | **Intuitive** | Field Service Support Engineer 2 | Orlando, FL | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000165308269?s=gh-new-grad-healthcare-jobs-2027) |
