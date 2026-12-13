@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-1221-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-529-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
-  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-1213-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-522-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Companies-96-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -79,7 +79,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Humana** | Home Health Registered Nurse | Lake Oswego, Oregon | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-humana-R-439010?s=gh-new-grad-healthcare-jobs-2027) |
 | **Genentech** | 2027 Summer Intern - Research Oncology | South San Francisco | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130866?s=gh-new-grad-healthcare-jobs-2027) |
 | **Bristol Myers Squibb** | Summer Intern – Scientific Data Platforms (Oncology Omics) | Cambridge Crossing | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609477?s=gh-new-grad-healthcare-jobs-2027) |
-| **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31404?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | RN Clinical Nurse Coordinator I - Pediatrics Gastroenterology | Washington University Medical | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99126?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boys Town** | Registered Nurse- Psych Unit | Omaha, NE | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-8633?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boys Town** | Registered Nurse - Pediatrics (Part-Time) | Omaha, NE | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9730?s=gh-new-grad-healthcare-jobs-2027) |
@@ -92,9 +91,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Miami** | Certified Nursing Assistant (U), Cardiothoracic, Per Diem (PD) | Miami, Florida | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-university-of-miami-R100103041?s=gh-new-grad-healthcare-jobs-2027) |
 | **University of Miami** | Registered Nurse 1-  UHealth Boca Raton | Boca Raton, Florida | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-university-of-miami-R100103654?s=gh-new-grad-healthcare-jobs-2027) |
 | **University of Miami** | Advanced Practice Registered Nurse - Diagnostic Radiology - Full Time | Miami, Florida | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-university-of-miami-R100103381?s=gh-new-grad-healthcare-jobs-2027) |
-| **Vertex Pharmaceuticals** | Summer 2027 Intern, Epidemiology (Remote) | Boston, MA | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31418?s=gh-new-grad-healthcare-jobs-2027) |
-| **Vertex Pharmaceuticals** | Summer 2027 Intern, Patient and Site Engagement | Boston, MA | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31415?s=gh-new-grad-healthcare-jobs-2027) |
-| **NVIDIA** | Research Intern, MONAI-Physio — Summer 2027 | US, NC, Durham | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030436?s=gh-new-grad-healthcare-jobs-2027) |
 | **Baxter International** | Advanced Surgery R&D Intern - NMI | Deerfield, Illinois | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214804?s=gh-new-grad-healthcare-jobs-2027) |
 | **AstraZeneca** | Cell Line Development Intern, Viral Vector for Cell Therapy | Gaithersburg - MD | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266091?s=gh-new-grad-healthcare-jobs-2027) |
 | **University of Texas at Austin** | Cardiovascular ICU Nocturnal Advanced Practice Provider | AUSTIN, TX | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-utaustin-utstaff-R_00050347?s=gh-new-grad-healthcare-jobs-2027) |
@@ -163,9 +159,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Entegris** | Quality Lab Technician I | Decatur, TX | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-16425?s=gh-new-grad-healthcare-jobs-2027) |
 | **Amazon.com Services LLC** | Applied Scientist I, Amazon Lists | Seattle, WA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3?s=gh-new-grad-healthcare-jobs-2027) |
 | **Danaher** | Scientist I Production Operations (Mammalian Cell Culture) | Chaska, Minnesota | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-danaher-R1315736?s=gh-new-grad-healthcare-jobs-2027) |
-| **Wash U** | Clinical Research Study Assistant I - Pediatrics Genetics | Washington University Medical | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99148?s=gh-new-grad-healthcare-jobs-2027) |
 | **Aerospace Corporation** | 2027 Research Associate – Atomic Clocks and Precision Timekeeping | El Segundo, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017437?s=gh-new-grad-healthcare-jobs-2027) |
 | **Carnegie Mellon University** | Postdoctoral Research Associate - Mellon College of Science - Neuroscience Institute | Pittsburgh, PA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2025418?s=gh-new-grad-healthcare-jobs-2027) |
+| **Wash U** | Clinical Research Study Assistant I - Pediatrics Genetics | Washington University Medical | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99148?s=gh-new-grad-healthcare-jobs-2027) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- Vaccine Drug Product Development | USA - Pennsylvania - West Point | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-msd-searchjobs-R429427?s=gh-new-grad-healthcare-jobs-2027) |
 | **Pfizer** | Associate Scientist | United States - New York -... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4968807?s=gh-new-grad-healthcare-jobs-2027) |
 | **Coherent Corp** | Lab Technician Day Shift A (Q2) | Easton, PA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-coherent-corp-2016193?s=gh-new-grad-healthcare-jobs-2027) |
@@ -251,8 +247,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Transamerica** | Retirement Plan Specialist - Financial Counselor (Series 6/7 and 63 required) (Remote) | Work From Home, USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063053?s=gh-new-grad-healthcare-jobs-2027) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-113120?s=gh-new-grad-healthcare-jobs-2027) |
 | **Oscar Health** | Behavioral Health Care Manager - VUC (5x8) 11a-7p | Remote (Texas) | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-oscar-8379997?s=gh-new-grad-healthcare-jobs-2027) |
-| **Johnson & Johnson** | Field Clinical Specialist (Central IL) - Johnson & Johnson MedTech, Circulatory Restoration... | Springfield, Illinois, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-113302?s=gh-new-grad-healthcare-jobs-2027) |
 | **Carnegie Mellon University** | Teaching Assistant/Residential Counselor - Mellon College of Science - PGSS | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2025380?s=gh-new-grad-healthcare-jobs-2027) |
+| **Johnson & Johnson** | Field Clinical Specialist (Central IL) - Johnson & Johnson MedTech, Circulatory Restoration... | Springfield, Illinois, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-113302?s=gh-new-grad-healthcare-jobs-2027) |
 | **Johnson & Johnson** | Field Clinical Specialist (Minneapolis) - Johnson & Johnson MedTech, Circulatory Restoration... | Minneapolis, Minnesota, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-112011?s=gh-new-grad-healthcare-jobs-2027) |
 | **Oscar Health** | Bilingual Behavioral Health Care Manager | Remote (Texas) | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-oscar-8380019?s=gh-new-grad-healthcare-jobs-2027) |
 | **Globus Medical** | Associate Spine Specialist (Hawaii) | Hawaii | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108409?s=gh-new-grad-healthcare-jobs-2027) |
@@ -361,8 +357,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Veeva Systems** | Consultant - Master Data Management | New Jersey - Princeton | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-veeva-03fb6d3a-54fd-4be4-b4e6-563660c79fa5?s=gh-new-grad-healthcare-jobs-2027) |
 | **Veeva Systems** | Consultant - Master Data Management | Wisconsin - Madison | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-veeva-c536085f-0d05-4b80-908e-5cb84d186ac6?s=gh-new-grad-healthcare-jobs-2027) |
 | **Veeva Systems** | Consultant - Master Data Management | Massachusetts - Boston | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-veeva-21f59f09-582f-466c-b1bf-3549059352a8?s=gh-new-grad-healthcare-jobs-2027) |
-| **NREL** | Postdoctoral Researcher - Uncertainty Quantification and Prediction Reliability | Golden, CO | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14603?s=gh-new-grad-healthcare-jobs-2027) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2023679?s=gh-new-grad-healthcare-jobs-2027) |
+| **NREL** | Postdoctoral Researcher - Uncertainty Quantification and Prediction Reliability | Golden, CO | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14603?s=gh-new-grad-healthcare-jobs-2027) |
 | **Centene** | Pharmacy Resident | Long Island City | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-centene-centene-external-1677336?s=gh-new-grad-healthcare-jobs-2027) |
 | **Johnson & Johnson** | Executive Oncology ABS Solid Tumor, GU - Pennsylvania- Johnson & Johnson Innovative Medicine | Pennsylvania | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-110662?s=gh-new-grad-healthcare-jobs-2027) |
 | **Becton Dickinson** | Clinical Sciences Specialist | RI Warwick | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-558981?s=gh-new-grad-healthcare-jobs-2027) |
@@ -455,7 +451,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 1221 current opportunities from 98 companies**
+**🎯 1213 current opportunities from 96 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
