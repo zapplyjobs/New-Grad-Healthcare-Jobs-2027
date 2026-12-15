@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-1634-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-781-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-1636-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-782-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-106-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,14 +65,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Genentech** | 2027 Summer Intern - TGP-Proteomics | South San Francisco | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130723?s=gh-new-grad-healthcare-jobs-2027) |
-| **Genentech** | 2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development... | South San Francisco | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131359?s=gh-new-grad-healthcare-jobs-2027) |
-| **Genentech** | 2027 Summer Intern – Computational Biology & Medicine (CBM), Immunology | South San Francisco | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132203?s=gh-new-grad-healthcare-jobs-2027) |
-| **Boys Town** | Registered Nurse - Pediatrics (Part-Time) | Omaha, NE | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9730?s=gh-new-grad-healthcare-jobs-2027) |
-| **Boys Town** | Registered Nurse (RN), Pediatrics (Part-Time) | Omaha, NE | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9890?s=gh-new-grad-healthcare-jobs-2027) |
-| **Boys Town** | LPN-Pediatrics (Part-Time) | Omaha, NE | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9901?s=gh-new-grad-healthcare-jobs-2027) |
-| **Tyson Foods** | Registered Nurse (RN) - A Shift - Holcomb, KS | Finney County Plant - Holcomb,... | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501878?s=gh-new-grad-healthcare-jobs-2027) |
-| **Baxter International** | Marketing Summer Internship - US Advanced Surgery | Deerfield, Illinois | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214774?s=gh-new-grad-healthcare-jobs-2027) |
+| **Genentech** | 2027 Summer Intern - TGP-Proteomics | South San Francisco | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130723?s=gh-new-grad-healthcare-jobs-2027) |
+| **Genentech** | 2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development... | South San Francisco | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131359?s=gh-new-grad-healthcare-jobs-2027) |
+| **Genentech** | 2027 Summer Intern – Computational Biology & Medicine (CBM), Immunology | South San Francisco | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132203?s=gh-new-grad-healthcare-jobs-2027) |
+| **Boys Town** | Registered Nurse - Pediatrics (Part-Time) | Omaha, NE | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9730?s=gh-new-grad-healthcare-jobs-2027) |
+| **Boys Town** | Registered Nurse (RN), Pediatrics (Part-Time) | Omaha, NE | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9890?s=gh-new-grad-healthcare-jobs-2027) |
+| **Boys Town** | LPN-Pediatrics (Part-Time) | Omaha, NE | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9901?s=gh-new-grad-healthcare-jobs-2027) |
+| **Tyson Foods** | Registered Nurse (RN) - A Shift - Holcomb, KS | Finney County Plant - Holcomb,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501878?s=gh-new-grad-healthcare-jobs-2027) |
+| **Baxter International** | Marketing Summer Internship - US Advanced Surgery | Deerfield, Illinois | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214774?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Physical Therapist/Clinical Associate (PRN - Sunset Hills, MO) - Orthopedics - Program in... | St. Louis, MO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99255?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | RN Clinical Nurse Coordinator - Surgical Oncology (Hepatobiliary) | Washington University Medical | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99240?s=gh-new-grad-healthcare-jobs-2027) |
 | **Ascension** | Registered Nurse OR Charge | Jacksonville, FL | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-38089?s=gh-new-grad-healthcare-jobs-2027) |
@@ -155,15 +155,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Argonne National Laboratory** | Postdoctoral Appointee:  Organic Chemist | Lemont, IL USA | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-argonne-argonne-careers-423343?s=gh-new-grad-healthcare-jobs-2027) |
-| **Amgen** | Associate Scientist - Synthetic Attribute Science | California - Thousand Oaks | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-263810?s=gh-new-grad-healthcare-jobs-2027) |
-| **Boeing** | Test & Evaluation Lab Technician (Associate or Mid-Level) | USA - Berkeley, MO | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528941?s=gh-new-grad-healthcare-jobs-2027) |
+| **Argonne National Laboratory** | Postdoctoral Appointee:  Organic Chemist | Lemont, IL USA | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-argonne-argonne-careers-423343?s=gh-new-grad-healthcare-jobs-2027) |
+| **Amgen** | Associate Scientist - Synthetic Attribute Science | California - Thousand Oaks | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-263810?s=gh-new-grad-healthcare-jobs-2027) |
+| **Boeing** | Test & Evaluation Lab Technician (Associate or Mid-Level) | USA - Berkeley, MO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528941?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Postdoctoral Research Associate - Radiology | Washington University Medical | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99222?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Laboratory Technician - Eurofins Environment Testing, Midland, TX | Midland, TX | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167053289?s=gh-new-grad-healthcare-jobs-2027) |
 | **Dell Technologies** | Engineering Lab Technician 4 | Austin, TX, United States | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-dell-technologies-303104?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Protein Purification & Expression - Associate Scientist | West Point, PA | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167027399?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Laboratory Technician - Environment Testing - Wet Chemistry- 2nd Shift, M-F | Lancaster, PA | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166991919?s=gh-new-grad-healthcare-jobs-2027) |
-| **Iterative Health** | Clinical Research Systems Specialist (eSource) | Remote or NYC, Cambridge or... | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-iterativehealth-4735966006?s=gh-new-grad-healthcare-jobs-2027) |
+| **Iterative Health** | Clinical Research Systems Specialist (eSource) | Remote or NYC, Cambridge or... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-iterativehealth-4735966006?s=gh-new-grad-healthcare-jobs-2027) |
 | **Zoetis** | Laboratory Technician - Virus Operations 1st Shift 7:15am - 3:45pm | Lincoln | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00022000?s=gh-new-grad-healthcare-jobs-2027) |
 | **University System of New Hampshire** | Postdoctoral Research Associate - Uncertainty Modeling | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-usnh-careers-JR9669?s=gh-new-grad-healthcare-jobs-2027) |
 | **University System of New Hampshire** | Postdoctoral Research Associate | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-usnh-careers-JR9666?s=gh-new-grad-healthcare-jobs-2027) |
@@ -242,7 +242,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Claims Representative I (Health & Dental) (US) | NY-LATHAM | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR212677?s=gh-new-grad-healthcare-jobs-2027) |
+| **Elevance Health** | Claims Representative I (Health & Dental) (US) | NY-LATHAM | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR212677?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Physical Therapist/Clinical Associate (O'Fallon, MO) - Women's Health - Program in Physical Therapy | O'Fallon, MO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99249?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Physical Therapist/Clinical Associate (Sunset Hills, MO) - Program in Physical Therapy - Orthopedics | St. Louis, MO | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99250?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Physical Therapist/Clinical Associate (Women's Health) - Program in Physical Therapy | 4444 Forest Park Ave. | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99248?s=gh-new-grad-healthcare-jobs-2027) |
@@ -297,12 +297,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Care Consultant Sr | MD-HANOVER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206221?s=gh-new-grad-healthcare-jobs-2027) |
-| **Elevance Health** | Clinical Review Nurse I | 6 Locations | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR212497?s=gh-new-grad-healthcare-jobs-2027) |
-| **USAA** | Life Insurance Sales Agent – Multi-Level  Opportunity | Tampa Crosstown | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-usaa-usaajobswd-R0122346?s=gh-new-grad-healthcare-jobs-2027) |
-| **Boys Town** | Clinic Nurse Case Manager- GI & Rheumatology (Part-Time) | Omaha, NE | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9878?s=gh-new-grad-healthcare-jobs-2027) |
-| **Cigna** | Pharmacy Technician - Accredo - Marlborough, MA (Onsite) | Marlborough, MA | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26014606?s=gh-new-grad-healthcare-jobs-2027) |
-| **Cigna** | Pharmacy Technician Representative - Accredo | Kent, WA | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26013352?s=gh-new-grad-healthcare-jobs-2027) |
+| **Elevance Health** | Care Consultant Sr | MD-HANOVER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206221?s=gh-new-grad-healthcare-jobs-2027) |
+| **Elevance Health** | Clinical Review Nurse I | 6 Locations | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR212497?s=gh-new-grad-healthcare-jobs-2027) |
+| **USAA** | Life Insurance Sales Agent – Multi-Level  Opportunity | Tampa Crosstown | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-usaa-usaajobswd-R0122346?s=gh-new-grad-healthcare-jobs-2027) |
+| **Boys Town** | Clinic Nurse Case Manager- GI & Rheumatology (Part-Time) | Omaha, NE | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9878?s=gh-new-grad-healthcare-jobs-2027) |
+| **Cigna** | Pharmacy Technician - Accredo - Marlborough, MA (Onsite) | Marlborough, MA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26014606?s=gh-new-grad-healthcare-jobs-2027) |
+| **Cigna** | Pharmacy Technician Representative - Accredo | Kent, WA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26013352?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Sanitation Technician DCM Facilities - Comparative Medicine | Washington University Medical | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99237?s=gh-new-grad-healthcare-jobs-2027) |
 | **Ascension** | Family Medicine Physician | Chilton, WI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-453686?s=gh-new-grad-healthcare-jobs-2027) |
 | **Ascension** | Urologist | Appleton, WI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-453683?s=gh-new-grad-healthcare-jobs-2027) |
@@ -483,7 +483,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 1634 current opportunities from 106 companies**
+**🎯 1636 current opportunities from 106 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
