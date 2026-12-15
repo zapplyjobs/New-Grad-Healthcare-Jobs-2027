@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse General Trauma | Wichita, KS | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1279162?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Registered Nurse Med Surg Float Pool | Nashville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40812?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Patient Care Technician Cardiac | Nashville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-38629?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse General Trauma | Wichita, KS | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1279162?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse Med Surg Float Pool | Nashville, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40812?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Patient Care Technician Cardiac | Nashville, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-38629?s=gh-new-grad-healthcare-jobs-2027) |
 | **Tyson Foods** | Registered Nurse (RN) - A Shift - Holcomb, KS | Finney County Plant - Holcomb,... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501878?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boys Town** | Registered Nurse - Pediatrics (Part-Time) | Omaha, NE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9730?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boys Town** | Registered Nurse (RN), Pediatrics (Part-Time) | Omaha, NE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boystown-boystowncareers-REQ-2026-9890?s=gh-new-grad-healthcare-jobs-2027) |
@@ -152,7 +152,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Amgen** | Associate Scientist - Synthetic Attribute Science | California - Thousand Oaks | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-263810?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Laboratory Technician - Eurofins Environment Testing, Midland, TX | Midland, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167053289?s=gh-new-grad-healthcare-jobs-2027) |
-| **Dell Technologies** | Engineering Lab Technician 4 | Austin, TX, United States | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-dell-technologies-303104?s=gh-new-grad-healthcare-jobs-2027) |
+| **Dell Technologies** | Engineering Lab Technician 4 | Austin, TX, United States | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-dell-technologies-303104?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Protein Purification & Expression - Associate Scientist | West Point, PA | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167027399?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Laboratory Technician - Environment Testing - Wet Chemistry- 2nd Shift, M-F | Lancaster, PA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166991919?s=gh-new-grad-healthcare-jobs-2027) |
 | **Iterative Health** | Clinical Research Systems Specialist (eSource) | Remote or NYC, Cambridge or... | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-iterativehealth-4735966006?s=gh-new-grad-healthcare-jobs-2027) |
@@ -235,9 +235,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Leidos** | MFLC Counselor: Short Term or As Needed Coverage, Great Falls, MT | Great Falls, MT | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199163?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Physical Therapist Outpatient | Schaumburg, IL | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1324135?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Physical Therapist Day Rehab | Elk Grove Village, IL | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1322234?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Licensed Behavioral Health Counselor School Therapist | Indianapolis, IN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-20142?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Physical Therapist Outpatient | Schaumburg, IL | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1324135?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Physical Therapist Day Rehab | Elk Grove Village, IL | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1322234?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Licensed Behavioral Health Counselor School Therapist | Indianapolis, IN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-20142?s=gh-new-grad-healthcare-jobs-2027) |
 | **Johnson & Johnson** | Field Clinical Specialist (Minneapolis) - Johnson & Johnson MedTech, Circulatory Restoration... | Minneapolis, Minnesota, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jj-jj-R-112011?s=gh-new-grad-healthcare-jobs-2027) |
 | **Elevance Health** | Claims Representative I (Health & Dental) (US) | NY-LATHAM | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR212677?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Physical Therapist/Clinical Associate (O'Fallon, MO) - Women's Health - Program in Physical Therapy | O'Fallon, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99249?s=gh-new-grad-healthcare-jobs-2027) |
@@ -290,9 +290,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Certified Medical Assistant Primary Care | McMinnville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-31291?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Outpatient Access and Referral Supervisor | Nashville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40547?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Otolaryngologist | Bartlesville, OK | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-455741?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Certified Medical Assistant Primary Care | McMinnville, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-31291?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Outpatient Access and Referral Supervisor | Nashville, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40547?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Otolaryngologist | Bartlesville, OK | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-2026-455741?s=gh-new-grad-healthcare-jobs-2027) |
 | **LLNL** | Plant-Microbial Interactions with Cryogenic NanoSIMS - Postdoctoral Researcher | Livermore, CA | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017436676?s=gh-new-grad-healthcare-jobs-2027) |
 | **Hims & Hers** | R&D Sterile Compounding Technician | Los Alamitos, California | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-hims-and-hers-0c50072c-55fa-49ab-9d80-7db6c5e60928?s=gh-new-grad-healthcare-jobs-2027) |
 | **LLNL** | Low Energy Nuclear Physics - Postdoctoral Researcher | Livermore, CA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017426326?s=gh-new-grad-healthcare-jobs-2027) |
