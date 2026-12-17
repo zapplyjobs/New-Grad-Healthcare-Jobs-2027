@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse Cardiothoracic Stepdown | Indianapolis, IN | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-39511?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Licensed Practical Nurse | Milwaukee, WI | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-20228?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Registered Nurse  Trauma Neuro Stepdown | Indianapolis, IN | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42156?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse Cardiothoracic Stepdown | Indianapolis, IN | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-39511?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Licensed Practical Nurse | Milwaukee, WI | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-20228?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse  Trauma Neuro Stepdown | Indianapolis, IN | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42156?s=gh-new-grad-healthcare-jobs-2027) |
 | **Genentech** | 2027 Summer Intern — Translational Medicine — Ophthalmology | South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131328?s=gh-new-grad-healthcare-jobs-2027) |
 | **Elevance Health** | Overnight Resource & Referral Specialist | MA BOSTON 200 STATE ST | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR215458?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | RN Clinical Nurse Coordinator - Otolaryngology | West County - St. Louis, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99331?s=gh-new-grad-healthcare-jobs-2027) |
@@ -234,7 +234,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Occupational Therapist | Manhattan, KS | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-17680?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Occupational Therapist | Manhattan, KS | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-17680?s=gh-new-grad-healthcare-jobs-2027) |
 | **Boston Scientific** | Clinical Specialist, SCS - Nashville, TN | Nashville US-TN, United States... | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602814140629?s=gh-new-grad-healthcare-jobs-2027) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Detroit, MI | Detroit Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-stryker-strykercareers-R576549?s=gh-new-grad-healthcare-jobs-2027) |
 | **Medtronic** | Associate Clinical Specialist | San Juan, Puerto Rico, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-medtronic-medtroniccareers-R81905?s=gh-new-grad-healthcare-jobs-2027) |
@@ -285,11 +285,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478284051?s=gh-new-grad-healthcare-jobs-2027) |
-| **UL Solutions** | Test Technician - Automotive Batteries | Auburn Hills, MI, United States | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-ul-solutions-11746?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Certified Pharmacy Technician | Nashville, TN | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-35511?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Medical Assistant Oncology | Panama City, FL | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1311252?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | OB/GYN Physician | Austin, TX | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-37414?s=gh-new-grad-healthcare-jobs-2027) |
+| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478284051?s=gh-new-grad-healthcare-jobs-2027) |
+| **UL Solutions** | Test Technician - Automotive Batteries | Auburn Hills, MI, United States | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-ul-solutions-11746?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Certified Pharmacy Technician | Nashville, TN | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-35511?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Medical Assistant Oncology | Panama City, FL | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1311252?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | OB/GYN Physician | Austin, TX | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-37414?s=gh-new-grad-healthcare-jobs-2027) |
 | **LLNL** | Nondestructive Evaluation Ultrasound - Postdoctoral Researcher | Livermore, CA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017491286?s=gh-new-grad-healthcare-jobs-2027) |
 | **Elevance Health** | Utilization Management Representative I | 11 Locations | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR213344?s=gh-new-grad-healthcare-jobs-2027) |
 | **Elevance Health** | Managed Care Coordinator | VA-Norfolk | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR214024?s=gh-new-grad-healthcare-jobs-2027) |
