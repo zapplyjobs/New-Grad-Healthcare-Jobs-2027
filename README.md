@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Patient Care Tech Med Surg | Murfreesboro, TN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1311323?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Registered Nurse Ortho | Racine, WI | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-32959?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Registered Nurse Adult ED | Indianapolis, IN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42124?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Patient Care Tech Med Surg | Murfreesboro, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1311323?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse Ortho | Racine, WI | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-32959?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Registered Nurse Adult ED | Indianapolis, IN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42124?s=gh-new-grad-healthcare-jobs-2027) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0502495?s=gh-new-grad-healthcare-jobs-2027) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Portland, ME | Portland Plant - Portland, Maine | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0502382?s=gh-new-grad-healthcare-jobs-2027) |
 | **Genentech** | 2027 Summer Intern — Translational Medicine — Ophthalmology | South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131328?s=gh-new-grad-healthcare-jobs-2027) |
@@ -153,7 +153,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amgen** | Medical Science Liaison, Inflammation, Michigan/Indiana | Michigan - Detroit | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-263981?s=gh-new-grad-healthcare-jobs-2027) |
 | **Amgen** | Process Development Associate Scientist- Biological and Structural Characterization | Massachusetts - Cambridge | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-261315?s=gh-new-grad-healthcare-jobs-2027) |
 | **Eurofins** | Environmental Fate Associate Scientist | Easton, MD | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167505489?s=gh-new-grad-healthcare-jobs-2027) |
-| **Eurofins** | Sample Milling Operations Support Laboratory Technician | Columbia, MO | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167479770?s=gh-new-grad-healthcare-jobs-2027) |
+| **Eurofins** | Sample Milling Operations Support Laboratory Technician | Columbia, MO | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000167479770?s=gh-new-grad-healthcare-jobs-2027) |
 | **Lila Sciences** | Scientist I, Translational Biology | Cambridge, MA USA | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lilasciences-4548721009?s=gh-new-grad-healthcare-jobs-2027) |
 | **Wash U** | Postdoctoral Research Associate - Cardiology | Washington University Medical | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wustl-external-JR99304?s=gh-new-grad-healthcare-jobs-2027) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amgen-careers-R-264655?s=gh-new-grad-healthcare-jobs-2027) |
@@ -272,10 +272,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478284051?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Patient Care Tech Multispecialty Surgical | Indianapolis, IN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42143?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Family Medicine Physician | New London, WI | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36494?s=gh-new-grad-healthcare-jobs-2027) |
-| **Ascension** | Child Life Specialist | Austin, TX | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40258?s=gh-new-grad-healthcare-jobs-2027) |
+| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478284051?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Patient Care Tech Multispecialty Surgical | Indianapolis, IN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-42143?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Family Medicine Physician | New London, WI | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-36494?s=gh-new-grad-healthcare-jobs-2027) |
+| **Ascension** | Child Life Specialist | Austin, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40258?s=gh-new-grad-healthcare-jobs-2027) |
 | **LLNL** | Nondestructive Evaluation Ultrasound - Postdoctoral Researcher | Livermore, CA | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017491286?s=gh-new-grad-healthcare-jobs-2027) |
 | **Intuitive** | da Vinci Specialist - Baltimore MD | Baltimore, MD | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000167423359?s=gh-new-grad-healthcare-jobs-2027) |
 | **Delta Dental** | Dental Auditor | Okemos, MI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rhsc-delta-dental-of-michigan-JR101567?s=gh-new-grad-healthcare-jobs-2027) |
