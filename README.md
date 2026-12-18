@@ -279,7 +279,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **AstraZeneca** | Oncology Account Specialist- (Gyn/GU)- Miami, FL | Miami - FL | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Miami---FL/Oncology-Account-Specialist---Gyn-GU---Miami--FL_R-266942-1?utm_source=zapply) |
+| **AstraZeneca** | Oncology Account Specialist- (Gyn/GU)- Miami, FL | Miami - FL | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Miami---FL/Oncology-Account-Specialist---Gyn-GU---Miami--FL_R-266942-1?utm_source=zapply) |
 | **Ascension** | Certified Medical Assistant Float | Murfreesboro, TN | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29481EXTERNALENUS/Certified-Medical-Assistant-Float?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Nashville, TN | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS23777EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | Pediatric Neurologist | Indianapolis, IN | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455697EXTERNALENUS/Pediatric-Neurologist?utm_source=zapply) |
