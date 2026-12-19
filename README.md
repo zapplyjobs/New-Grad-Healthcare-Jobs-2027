@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2281-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2276-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
   <img src="https://img.shields.io/badge/Nursing-1176-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
-  <img src="https://img.shields.io/badge/Companies-90-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-89-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse Clinic | Nashville, TN | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38176EXTERNALENUS/Registered-Nurse-Clinic?utm_source=zapply) |
-| **Ascension** | Registered Nurse CVOR | Austin, TX | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1286076EXTERNALENUS/Registered-Nurse-CVOR?utm_source=zapply) |
-| **Ascension** | Physical Therapist Inpatient | Elk Grove Village, IL | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1310769EXTERNALENUS/Physical-Therapist-Inpatient?utm_source=zapply) |
+| **Ascension** | Interventional Registered Nurse | Milwaukee, WI | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1322029EXTERNALENUS/Interventional-Registered-Nurse?utm_source=zapply) |
+| **Ascension** | Interventional Registered Nurse | Milwaukee, WI | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1292220EXTERNALENUS/Interventional-Registered-Nurse?utm_source=zapply) |
+| **Ascension** | Registered Nurse Med Surg | Murfreesboro, TN | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS24400EXTERNALENUS/Registered-Nurse-Med-Surg?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics) | South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330?utm_source=zapply) |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
@@ -121,7 +121,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Calico Labs** | Intern, Proteomics (BS or MS) | South San Francisco, CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.calicolabs.com/careers/?gh_jid=8967952002&utm_source=zapply) |
 | **Intuitive** | Clinical Development Engineering Intern | Sunnyvale, CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000164668609?utm_source=zapply) |
 | **Amgen** | Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027) | United States - Remote | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965?utm_source=zapply) |
-| **Biogen** | 2027 IMPACT Intern | Cambridge, MA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://biibhr.wd3.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-IMPACT-Intern_REQ24427?utm_source=zapply) |
 | **HNTB** | New Grad Scientist I - Summer 2027 - Central Division (For Current/Returning HNTB Interns Only) | Dallas, TX | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Dallas-TX/New-Grad-Scientist-I---Summer-2027---Central-Division--For-Current-Returning-HNTB-Interns-Only-_R-31129-1?utm_source=zapply) |
 | **Lilly USA** | MBA ARDLP Intern | US, Indianapolis IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/MBA-ARDLP-Intern_R-111827?utm_source=zapply) |
 | **Lilly USA** | Campus - MS Statistics Intern | US, Indianapolis IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Campus---MS-Statistics-Intern_R-110151?utm_source=zapply) |
@@ -163,8 +162,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Mill** | Hardware Lab Technician (Temporary) - 2nd Shift | San Bruno, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765896005?utm_source=zapply) |
 | **Mill** | Hardware Lab Technician (Temporary) - 1st Shift | San Bruno, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765895005?utm_source=zapply) |
 | **NOV** | QC Lab Technician | Houston, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46519?utm_source=zapply) |
+| **HPE** | Global SE Lab Technician Services Manager | Sunnyvale, California, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Global-SE-Lab-Technician-Services-Manager_1219211-3?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264655?utm_source=zapply) |
-| **HPE** | Global SE Lab Technician Services Manager | Sunnyvale, California, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Global-SE-Lab-Technician-Services-Manager_1219211-1?utm_source=zapply) |
 | **Bristol Myers Squibb** | Clinical Trial Physician | Remote - United States - US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Clinical-Trial-Physician_R1609484-1?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Research Associate - Kenneth C. Griffin School of Computer Science - LTI | Pittsburgh, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Research-Associate---Kenneth-C-Griffin-School-of-Computer-Science---LTI_2025479?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143853?utm_source=zapply) |
@@ -183,10 +182,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lila Sciences** | Scientist I, Translational Biology | Cambridge, MA USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/lilasciences/jobs/4548721009?utm_source=zapply) |
 | **Danaher** | Chemical Laboratory Technician | New Port Richey, Florida,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/New-Port-Richey-Florida-United-States/Chemical-Laboratory-Technician_R1324737?utm_source=zapply) |
 | **Baxter International** | Research Scientist I - Material Science | Round Lake, Illinois | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Research-Scientist-I---Material-Science_JR-212825-1?utm_source=zapply) |
+| **Stanley Black & Decker** | 1st Shift - Quality Lab Technician Pay Rate:  $23.50/hour | East Longmeadow, MA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/East-Longmeadow-MA-United-States/XMLNAME-1st-Shift---Quality-Lab-Technician-Pay-Rate----2350-hour_REQ-1000054189-1?utm_source=zapply) |
 | **Iterative Health** | Clinical Research Systems Specialist (eSource) | Remote or NYC, Cambridge or... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/iterativehealth/jobs/4735965006?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Research Associate - College of Engineering - Department of Materials Science and... | Pittsburgh, PA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Research-Associate---College-of-Engineering---Department-of-Materials-Science-and-Engineering_2025461?utm_source=zapply) |
 | **Baker Hughes** | ANALYTICAL LABORATORY TECHNICIAN | TX-SUGAR LAND | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-SUGAR-LAND-12645-WEST-AIRPORT-BLVD/ANALYTICAL-LABORATORY-TECHNICIAN_R174158?utm_source=zapply) |
-| **Stanley Black & Decker** | 1st Shift - Quality Lab Technician Pay Rate:  $23.50/hour | East Longmeadow, MA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/East-Longmeadow-MA-United-States/XMLNAME-1st-Shift---Quality-Lab-Technician-Pay-Rate----2350-hour_REQ-1000054189-1?utm_source=zapply) |
 | **Boeing** | Test & Evaluation Lab Technician (Associate or Mid-Level) | USA - Berkeley, MO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Test---Evaluation-Lab-Technician--Associate-or-Mid-Level-_JR2026528941-1?utm_source=zapply) |
 | **UL Solutions** | Laboratory Technician - 2nd Shift | Lowell, AR, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11774?utm_source=zapply) |
 | **Dell Technologies** | Engineering Lab Technician 4 | Austin, TX, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303104?utm_source=zapply) |
@@ -233,9 +232,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **Ascension** | Outpatient Pediatric Occupational Therapist | Carmel, IN | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38622EXTERNALENUS/Outpatient-Pediatric-Occupational-Therapist?utm_source=zapply) |
 | **Ascension** | Physical Therapist Acute | Hoffman Estates, IL | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1302211EXTERNALENUS/Physical-Therapist-Acute?utm_source=zapply) |
 | **Ascension** | Physical Therapist Acute | Hoffman Estates, IL | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026436216EXTERNALENUS/Physical-Therapist-Acute?utm_source=zapply) |
-| **Ascension** | Physical Therapist | Baltimore, MD | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1312060EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
@@ -282,9 +281,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Family Medicine Physician | Luling, TX | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455256EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
-| **Ascension** | Otolaryngologist | Broken Arrow, OK | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1308590EXTERNALENUS/Otolaryngologist?utm_source=zapply) |
-| **Ascension** | Hand Orthopedic Surgeon | JACKSONVILLE, FL | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10584EXTERNALENUS/Hand-Orthopedic-Surgeon?utm_source=zapply) |
+| **Ascension** | Certified Medical Assistant Gastroenterology | Lebanon, TN | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29477EXTERNALENUS/Certified-Medical-Assistant-Gastroenterology?utm_source=zapply) |
+| **Ascension** | Family Medicine Physician | Bartlesville, OK | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025430384EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
+| **Ascension** | Pediatric General Surgeon | Indianapolis, IN | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438780EXTERNALENUS/Pediatric-General-Surgeon?utm_source=zapply) |
 | **Globus Medical** | Entry Level Associate Neurophysiologist (Parkersburg, WV/Marietta, OH) | West Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-Level-Associate-Neurophysiologist--Parkersburg--WV-Marietta--OH-_JR108509-2?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
@@ -319,7 +318,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Miami** | Medical Assistant 1 - West Palm Beach | West Palm Beach, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100103957/Medical-Assistant-1-West-Palm-Beach?utm_source=zapply) |
 | **MedVet** | Dermatology Veterinary Assistant | Worthington, Ohio | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/oHjeBfwz?utm_source=zapply) |
 | **MedVet** | Specialty Departments Veterinary Client Service Representative | Cincinnati, Ohio | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/obleBfw5?utm_source=zapply) |
-| **Zoetis** | Technician Specialist | Kalamazoo - Downtown Portage Street | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Downtown-Portage-Street/Technician-Specialist--GDC-_JR00022193?utm_source=zapply) |
 | **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
 | **Baxter International** | Quality Lab Analyst I (M-F, 10am-7pm) | Marion, North Carolina | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Marion-North-Carolina/Quality-Lab-Analyst-I_JR-212547-1?utm_source=zapply) |
 | **CACI** | Optician | Danbury, CT, US | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336129-1?utm_source=zapply) |
@@ -461,7 +459,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2281 current opportunities from 90 companies**
+**🎯 2276 current opportunities from 89 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
