@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2304-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1177-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
-  <img src="https://img.shields.io/badge/Companies-93-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2308-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1180-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Companies-92-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -123,10 +123,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Calico Labs** | Intern, Proteomics (BS or MS) | South San Francisco, CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.calicolabs.com/careers/?gh_jid=8967952002&utm_source=zapply) |
 | **Intuitive** | Clinical Development Engineering Intern | Sunnyvale, CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000164668609?utm_source=zapply) |
 | **Amgen** | Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027) | United States - Remote | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965?utm_source=zapply) |
+| **Moderna** | 2027 Intern, TMF Systems & Operations | Cambridge, Massachusetts,... | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220?utm_source=zapply) |
+| **Moderna** | Intern, Global Safety Epidemiology, Infectious Rare Disease | Cambridge, Massachusetts,... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R19876?utm_source=zapply) |
+| **Moderna** | Intern, Oncology Biostatistics | Cambridge, Massachusetts,... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Oncology-Biostatistics_R19867-1?utm_source=zapply) |
 | **Lilly USA** | MBA ARDLP Intern | US, Indianapolis IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/MBA-ARDLP-Intern_R-111827?utm_source=zapply) |
 | **Lilly USA** | Campus - MS Statistics Intern | US, Indianapolis IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Campus---MS-Statistics-Intern_R-110151?utm_source=zapply) |
 | **Lilly USA** | Campus - PhD Statistician Intern | US, Indianapolis IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Campus---PhD-Statistician-Intern_R-110150?utm_source=zapply) |
-| **Biogen** | 2027 IMPACT Intern | Cambridge, MA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://biibhr.wd3.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-IMPACT-Intern_REQ24427?utm_source=zapply) |
 | **Zoetis** | Information Technology Intern – Veterinary Medicine R&D & Commercial Genetics | Kalamazoo - Kilgore Road | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Kilgore-Road/Information-Technology-Intern---Veterinary-Medicine-R-D---Commercial-Genetics_JR00022062-2?utm_source=zapply) |
 | **Generac** | Lab Technician Intern | Santa Monica, CA  - USA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/Santa-Monica-CA----USA/Lab-Technician-Intern_JR14695?utm_source=zapply) |
 | **HP Inc** | Chemical Engineer / Chemist Postdoctoral Intern | Corvallis, Oregon, United... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Electrical-Hardware-Engineering-Intern_UNI4765-1?utm_source=zapply) |
@@ -154,9 +156,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eurofins** | Laboratory Technician l (Wednesday-Sunday) | Columbia, MO | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167975849?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Monday- Friday/Part-Time) | Columbia, MO | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167972409?utm_source=zapply) |
 | **Amgen** | Medical Science Liaison - Obesity and Related Conditions  - Charlotte, NC | North Carolina - Charlotte | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---North-Carolina---Charlotte/Medical-Science-Liaison---Obesity-and-Related-Conditions----Charlotte--NC_R-265116?utm_source=zapply) |
-| **Mill** | Hardware Lab Technician (Temporary) - 3rd Shift | San Bruno, California | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765897005?utm_source=zapply) |
-| **Mill** | Hardware Lab Technician (Temporary) - 2nd Shift | San Bruno, California | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765896005?utm_source=zapply) |
-| **Mill** | Hardware Lab Technician (Temporary) - 1st Shift | San Bruno, California | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765895005?utm_source=zapply) |
+| **Mill** | Hardware Lab Technician (Temporary) - 3rd Shift | San Bruno, California | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765897005?utm_source=zapply) |
+| **Mill** | Hardware Lab Technician (Temporary) - 2nd Shift | San Bruno, California | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765896005?utm_source=zapply) |
+| **Mill** | Hardware Lab Technician (Temporary) - 1st Shift | San Bruno, California | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765895005?utm_source=zapply) |
 | **Zoetis** | Laboratory Technician - Fermentation 3rd Shift Sunday - Thursday 10:00pm - 6:30am | Lincoln | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Fermentation-3rd-Shift-Sunday---Thursday-10-00pm---6-30am_JR00022428?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
 | **Amentum** | Microbiologist | TX-Houston | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Microbiologist_R0175556-9?utm_source=zapply) |
@@ -300,9 +302,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Atlantic Health System** | Materials Representative: Per Diem, 8a-4p w/ every third weekend; Atlantic Health Newton and... | Newton, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35150?utm_source=zapply) |
 | **Humana** | Consultative Pharmacy Technician | Remote, Ohio | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-438750/Consultative-Pharmacy-Technician?utm_source=zapply) |
 | **Wellmark, Inc.** | Imaging Specialist | Des Moines, IA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000167744839?utm_source=zapply) |
+| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Washington University Medical | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98909?utm_source=zapply) |
 | **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Chesterfield, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Chesterfield-MO/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98780?utm_source=zapply) |
-| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Boys Town** | Postdoctoral Research Fellow- Human Auditory Development Laboratory | Omaha, NE | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Postdoctoral-Research-Fellow_REQ-2026-9951-1?utm_source=zapply) |
 | **Boys Town** | Audiology Assistant | Omaha, NE | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Audiology-Assistant_REQ-2026-9922?utm_source=zapply) |
 | **Cigna** | Pharmacy Operations Representative - Accredo - Elmhurst, IL | Elmhurst, IL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Elmhurst-IL/Pharmacy-Operations-Representative---Accredo---Elmhurst--IL_26014506?utm_source=zapply) |
@@ -327,6 +329,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MedVet** | Dermatology Veterinary Assistant | Worthington, Ohio | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/oHjeBfwz?utm_source=zapply) |
 | **MedVet** | Specialty Departments Veterinary Client Service Representative | Cincinnati, Ohio | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/obleBfw5?utm_source=zapply) |
 | **CACI** | Optician | Danbury, CT, US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336129-1?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Technical-Development_R20404?utm_source=zapply) |
 | **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
 | **AeroVironment** | Postdoctoral Researcher in Spacecraft Control and Robotics | Albuquerque, NM | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Postdoctoral-Researcher-in-Spacecraft-Control-and-Robotics_9537?utm_source=zapply) |
 | **Baxter International** | Quality Lab Analyst I (M-F, 10am-7pm) | Marion, North Carolina | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Marion-North-Carolina/Quality-Lab-Analyst-I_JR-212547-1?utm_source=zapply) |
@@ -359,7 +362,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Boeing** | Instrumentation Technician C | Tukwila, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Instrumentation-Technician-C_JR2026524706-1?utm_source=zapply) |
 | **Oracle** | Associate Clinical Consultant | Fort Atkinson, WI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350414?utm_source=zapply) |
 | **Personalis** | Sample Accessioner 1 (Temp) | Fremont, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/personalisinc/jobs/8230059003?utm_source=zapply) |
-| **Barry-Wehmiller** | Project Manager, AEC | Atlanta, GA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Atlanta-GA/Project-Manager--AEC_R021502-1?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee - Mammalian Cell Biology and Genome Engineering | Lemont, IL USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Mammalian-Cell-Biology-and-Genome-Engineering_423784?utm_source=zapply) |
 | **Hologic** | Oncology Account Specialist - Southeast | Orlando, FL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12570?utm_source=zapply) |
 | **Mosai** | Oasis Reviewer- Part Time | Nashville, United States | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://mosai.bamboohr.com/careers/328?utm_source=zapply) |
@@ -371,6 +373,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson & Johnson** | District Manager, Oncology Solid Tumor GU | Arizona Any City | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Arizona-Any-City/District-Manager--Oncology-Solid-Tumor-GU_R-105253?utm_source=zapply) |
 | **Cencora** | Pharmacy Technician | Corona, California | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2620915/Pharmacy-Technician?utm_source=zapply) |
 | **Wellmark, Inc.** | Provider Network Coordinator | Des Moines, IA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000165838929?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Manufacturing Sciences & Technology (MS&T) | Norwood, Massachusetts, Drug... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250?utm_source=zapply) |
 | **Trinzic** | CRAFT Certified Strength and Conditioning Specialist (Level 3) | Randolph AFB, Texas | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Randolph-AFB-Texas/CRAFT-Certified-Strength-and-Conditioning-Specialist--Level-3-_R3002090?utm_source=zapply) |
 | **Bristol Myers Squibb** | Material Handler, Cell Therapy | Devens - MA - US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Material-Handler--Cell-Therapy_R1607886?utm_source=zapply) |
 | **Guidehouse** | Automation Cell Culture Biologist | MD, Bethesda | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Automation-Cell-Culture-Biologist_46256?utm_source=zapply) |
@@ -470,7 +473,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2304 current opportunities from 93 companies**
+**🎯 2308 current opportunities from 92 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
