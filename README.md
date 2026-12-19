@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2300-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1175-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2301-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1176-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-91-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -156,13 +156,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Mill** | Hardware Lab Technician (Temporary) - 3rd Shift | San Bruno, California | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765897005?utm_source=zapply) |
 | **Mill** | Hardware Lab Technician (Temporary) - 2nd Shift | San Bruno, California | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765896005?utm_source=zapply) |
 | **Mill** | Hardware Lab Technician (Temporary) - 1st Shift | San Bruno, California | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765895005?utm_source=zapply) |
+| **Pfizer** | Associate Scientist | United States - New York -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist_4968807-2?utm_source=zapply) |
 | **Zoetis** | Laboratory Technician - Fermentation 3rd Shift Sunday - Thursday 10:00pm - 6:30am | Lincoln | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Fermentation-3rd-Shift-Sunday---Thursday-10-00pm---6-30am_JR00022428?utm_source=zapply) |
 | **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264784?utm_source=zapply) |
 | **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
 | **Amentum** | Microbiologist | TX-Houston | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Microbiologist_R0175556-9?utm_source=zapply) |
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
-| **Pfizer** | Associate Scientist | United States - New York -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist_4968807-2?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
 | **NOV** | QC Lab Technician | Houston, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46519?utm_source=zapply) |
 | **Smiths Group** | Test Lab Technician - Opportunities on 1st & 2nd shift | 93 Lexington Drive, Laconia,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000167695460?utm_source=zapply) |
@@ -221,7 +221,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Honeywell Aerospace** | Engineering Lab Technician I | Glendale, AZ, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130599?utm_source=zapply) |
 | **Flagship Pioneering** | Associate Scientist/Scientist I, Molecular Biology | Cambridge, MA USA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8956846002?gh_jid=8956846002&utm_source=zapply) |
 | **Ascension** | Cath Lab Technician Travel | MILWAUKEE, WI | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS12868EXTERNALENUS/Cath-Lab-Technician-Travel?utm_source=zapply) |
-| **AMETEK** | Oak Ridge Crystal Lab Technician 2nd Shift TN 37831 | Oak Ridge, US | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Oak-Ridge-Crystal-Lab-Technician-2nd-Shift-TN-37831/1444434900/?utm_source=zapply) |
 | **University of Miami** | Clinical Research Participant Specialist | Miami, Florida | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100100547/Clinical-Research-Participant-Specialist?utm_source=zapply) |
 | **Chan Zuckerberg Biohub** | Postdoctoral Fellow/ Scientist I, Functional Genomics and T Cell Biology | New York, NY (Onsite) | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/biohub/jobs/8351080?utm_source=zapply) |
 | **University of Miami** | Clinical Research Coordinator 1 | Miami, Florida | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100102320/Clinical-Research-Coordinator-1?utm_source=zapply) |
@@ -241,6 +240,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Physical Therapist | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS24728EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
 | **Ascension** | Licensed Clinical Social Worker | Centerville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29454EXTERNALENUS/Licensed-Clinical-Social-Worker?utm_source=zapply) |
 | **Ascension** | Outpatient Pediatric Occupational Therapist | Carmel, IN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38622EXTERNALENUS/Outpatient-Pediatric-Occupational-Therapist?utm_source=zapply) |
+| **Arkansas Children's** | Patient Access Representative I | Little Rock, R0025081 | First seen 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Patient-Access-Representative-I_R0025081?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Saginaw/Bay City, MI | Bay City, Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bay-City-Michigan/Clinical-Specialist--Joint-Replacement---Saginaw-Bay-City--MI_R580130?utm_source=zapply) |
@@ -290,7 +290,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Cardiovascular Surgeon Physician | Milwaukee, WI | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS18222EXTERNALENUS/Cardiovascular-Surgeon-Physician?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Franklin, WI | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455436EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | Child & Adolescent Psychiatrist | Appleton, WI | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22067EXTERNALENUS/Child-Adolescent-Psychiatrist?utm_source=zapply) |
-| **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
+| **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
 | **Globus Medical** | Entry Level Associate Neurophysiologist (Parkersburg, WV/Marietta, OH) | West Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-Level-Associate-Neurophysiologist--Parkersburg--WV-Marietta--OH-_JR108509-2?utm_source=zapply) |
@@ -468,7 +468,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2300 current opportunities from 91 companies**
+**🎯 2301 current opportunities from 91 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
