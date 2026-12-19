@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2272-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1174-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2270-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1173-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-88-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -150,11 +150,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Eurofins** | Associate Scientist | Lancaster, PA | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167977979?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Wednesday-Sunday) | Columbia, MO | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167975849?utm_source=zapply) |
-| **Eurofins** | Laboratory Technician l (Monday- Friday/Part-Time) | Columbia, MO | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167972409?utm_source=zapply) |
+| **Eurofins** | Laboratory Technician l (Monday- Friday/Part-Time) | Columbia, MO | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167972409?utm_source=zapply) |
 | **Amgen** | Medical Science Liaison - Obesity and Related Conditions  - Charlotte, NC | North Carolina - Charlotte | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---North-Carolina---Charlotte/Medical-Science-Liaison---Obesity-and-Related-Conditions----Charlotte--NC_R-265116?utm_source=zapply) |
+| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Pfizer** | Associate Scientist | United States - New York -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist_4968807-2?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
-| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264784?utm_source=zapply) |
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
@@ -284,7 +284,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Geriatrician | Indianapolis, IN | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453442EXTERNALENUS/Geriatrician?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Newburgh, IN | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1311628EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | Hematology Oncology Physician | Indianapolis, IN | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1271304EXTERNALENUS/Hematology-Oncology-Physician?utm_source=zapply) |
-| **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
+| **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
 | **Globus Medical** | Entry Level Associate Neurophysiologist (Parkersburg, WV/Marietta, OH) | West Virginia | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-Level-Associate-Neurophysiologist--Parkersburg--WV-Marietta--OH-_JR108509-2?utm_source=zapply) |
@@ -323,7 +323,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Optician | Danbury, CT, US | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336129-1?utm_source=zapply) |
 | **University of Miami** | Radiologic Technologist 3 | Deerfield Beach, Florida | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100102451/Radiologic-Technologist-1?utm_source=zapply) |
 | **MedVet** | Veterinary Client Service Representative | McMurray, Pennsylvania | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/o73eBfwJ?utm_source=zapply) |
-| **LLNL** | Plant-Microbial Interactions with Cryogenic NanoSIMS - Postdoctoral Researcher | Livermore, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017436676?utm_source=zapply) |
+| **LLNL** | Plant-Microbial Interactions with Cryogenic NanoSIMS - Postdoctoral Researcher | Livermore, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017436676?utm_source=zapply) |
 | **USAA** | Life Insurance Sales Agent – Multi-Level  Opportunity | Tampa Crosstown | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Tampa-Crosstown/Life-Insurance-Sales-Agent---Multi-Level--Opportunity_R0122346?utm_source=zapply) |
 | **Hims & Hers** | R&D Sterile Compounding Technician | Los Alamitos, California | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hims-and-hers/0c50072c-55fa-49ab-9d80-7db6c5e60928?utm_source=zapply) |
 | **LLNL** | Low Energy Nuclear Physics - Postdoctoral Researcher | Livermore, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017426326?utm_source=zapply) |
@@ -345,7 +345,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **UL Solutions** | Laboratory Assistant | Lowell, AR, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11095?utm_source=zapply) |
 | **UL Solutions** | Laboratory Assistant | Lowell, AR, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11711?utm_source=zapply) |
 | **UL Solutions** | Laboratory Assistant | Lowell, AR, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11713?utm_source=zapply) |
-| **Boeing** | Instrumentation Technician C | Tukwila, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Instrumentation-Technician-C_JR2026524706-1?utm_source=zapply) |
 | **Bristol Myers Squibb** | Lab Services Specialist | San Diego - CA - US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Lab-Services-Specialist_R1609425?utm_source=zapply) |
 | **Hims & Hers** | Pharmacy Technician, Non-Sterile Compounding | Mesa, Arizona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hims-and-hers/24bcc45b-5503-424c-a8e8-6404ee585f2c?utm_source=zapply) |
 | **Oracle** | Associate Clinical Consultant | Fort Atkinson, WI, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350414?utm_source=zapply) |
@@ -460,7 +459,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2272 current opportunities from 88 companies**
+**🎯 2270 current opportunities from 88 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
