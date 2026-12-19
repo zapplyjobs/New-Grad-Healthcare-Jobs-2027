@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2279-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1169-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2289-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1175-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-90-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -71,9 +71,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cigna** | Managed Care Resident - Evernorth Remote/Hybrid (Pharma Contracting & Strategy) | United States Work at Home | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth-Remote-Hybrid--Pharma-Contracting---Strategy-_26015017?utm_source=zapply) |
 | **AstraZeneca** | Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level | Wilmington - DE | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966?utm_source=zapply) |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
-| **Ascension** | Registered Nurse NICU | Nashville, TN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31661EXTERNALENUS/Registered-Nurse-NICU?utm_source=zapply) |
-| **Ascension** | Certified Nursing Assistant Skilled Nursing | Racine, WI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1318754EXTERNALENUS/Certified-Nursing-Assistant-Skilled-Nursing?utm_source=zapply) |
-| **Ascension** | Maternal Fetal Medicine Physician | Indianapolis, IN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38976EXTERNALENUS/Maternal-Fetal-Medicine-Physician?utm_source=zapply) |
+| **Ascension** | Registered Nurse Pediatric CVICU | Austin, TX | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1290219EXTERNALENUS/Registered-Nurse-Pediatric-CVICU?utm_source=zapply) |
+| **Ascension** | Registered Nurse Pediatric ICU | Austin, TX | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS19302EXTERNALENUS/Registered-Nurse-Pediatric-ICU?utm_source=zapply) |
+| **Ascension** | Registered Nurse Med Surg | Woodbury, TN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26553EXTERNALENUS/Registered-Nurse-Med-Surg?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **Boys Town** | Registered Nurse - Same Day Pediatrics (Part-Time Evenings) | Omaha, NE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Registered-Nurse---Same-Day-Pediatrics--Part-Time-Evenings-_REQ-2026-9585-1?utm_source=zapply) |
 | **Boys Town** | Registered Nurse (RN)- Clinic | Omaha, NE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Registered-Nurse--RN---Clinic_REQ-2025-7672-1?utm_source=zapply) |
@@ -84,6 +84,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Atlantic Health System** | Nursing Assistant I - Full Time, Days 7am-7pm, Gagnon 1 Cardiac, Atlantic Health Morristown... | Morristown, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34185?utm_source=zapply) |
 | **University of Miami** | Registered Nurse - Orthopedic Stepdown - Full Time | Miami, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100103643/Registered-Nurse-Orthopedic-Stepdown-Full-Time?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1?utm_source=zapply) |
+| **Vertex Pharmaceuticals** | Summer 2027 Intern, Statistical Programming (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Seguin-Plant---Seguin-Texas/Registered-Nurse--RN----2nd-Shift---Seguin--TX_R0502495-2?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Portland, ME | Portland Plant - Portland, Maine | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Portland-Plant---Portland-Maine/Registered-Nurse--RN----2nd-Shift---Portland--ME_R0502382-1?utm_source=zapply) |
 | **Wash U** | RN Clinical Nurse Coordinator - Otolaryngology | West County - St. Louis, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/West-County---St-Louis-MO/RN-Clinical-Nurse-Coordinator---Otolaryngology_JR99331?utm_source=zapply) |
@@ -148,7 +149,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
+| **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
 | **Zoetis** | Laboratory Technician - Fermentation 3rd Shift Sunday - Thursday 10:00pm - 6:30am | Lincoln | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Fermentation-3rd-Shift-Sunday---Thursday-10-00pm---6-30am_JR00022428?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264784?utm_source=zapply) |
@@ -234,7 +235,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
+| **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Saginaw/Bay City, MI | Bay City, Michigan | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bay-City-Michigan/Clinical-Specialist--Joint-Replacement---Saginaw-Bay-City--MI_R580130?utm_source=zapply) |
@@ -286,9 +287,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cigna** | Warehouse Associate Representative- Express Scripts | Whitestown, IN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Whitestown-IN/Warehouse-Associate-Representative--Express-Scripts_26015066?utm_source=zapply) |
 | **Cigna** | Pharmacy Technician Representative - Accredo | Kent, WA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Kent-WA/Pharmacy-Technician-Representative---Accredo_26013352?utm_source=zapply) |
 | **Globus Medical** | Entry Level Associate Neurophysiologist (Parkersburg, WV/Marietta, OH) | West Virginia | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-Level-Associate-Neurophysiologist--Parkersburg--WV-Marietta--OH-_JR108509-2?utm_source=zapply) |
+| **Ascension** | Family Medicine Physician | Broken Arrow, OK | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1291011EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | OB/GYN Physician | Murfreesboro, TN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39035EXTERNALENUS/OB-GYN-Physician?utm_source=zapply) |
 | **Ascension** | Patient Care Tech Multispecialty Surgical | Indianapolis, IN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39451EXTERNALENUS/Patient-Care-Tech-Multispecialty-Surgical?utm_source=zapply) |
-| **Ascension** | Certified Medical Assistant Primary Care | Nashville, TN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS21178EXTERNALENUS/Certified-Medical-Assistant-Primary-Care?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
@@ -371,6 +372,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cencora** | Field Reimbursement Specialist | Remote, Florida | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2611554/Field-Reimbursement-Specialist?utm_source=zapply) |
 | **Calico Labs** | Postdoctoral Fellow, Ruby Lab - Extracellular Matrix in Aging | South San Francisco, CA | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.calicolabs.com/careers/?gh_jid=8953527002&utm_source=zapply) |
 | **Cencora** | Field Reimbursement Specialist | Remote, Ohio | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2619503/Field-Reimbursement-Specialist?utm_source=zapply) |
+| **Vertex Pharmaceuticals** | Spring 2027 Co-Op, Protein Sciences | San Diego, CA | First seen 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Spring-2027-Co-Op--Protein-Sciences_REQ-31303?utm_source=zapply) |
 | **Iterative Health** | Executive Assistant - Office of the CEO | NYC | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/iterativehealth/jobs/4726281006?utm_source=zapply) |
 | **Hearst** | Executive Assistant | Carmel, IN, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hearst/jobs/4471758009?utm_source=zapply) |
 | **Lila Sciences** | Associate Engineer/Engineer I (1st shift) | Cambridge, MA USA | 2026-09-30 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/lilasciences/jobs/4291695009?utm_source=zapply) |
@@ -464,7 +466,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2279 current opportunities from 90 companies**
+**🎯 2289 current opportunities from 90 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
