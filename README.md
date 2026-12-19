@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2281-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1168-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
-  <img src="https://img.shields.io/badge/Companies-90-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2290-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1175-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Companies-91-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -84,6 +84,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Atlantic Health System** | Nursing Assistant I - Full Time, Days 7am-7pm, Gagnon 1 Cardiac, Atlantic Health Morristown... | Morristown, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34185?utm_source=zapply) |
 | **University of Miami** | Registered Nurse - Orthopedic Stepdown - Full Time | Miami, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100103643/Registered-Nurse-Orthopedic-Stepdown-Full-Time?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1?utm_source=zapply) |
+| **Vertex Pharmaceuticals** | Summer 2027 Intern, Statistical Programming (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Seguin-Plant---Seguin-Texas/Registered-Nurse--RN----2nd-Shift---Seguin--TX_R0502495-2?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Portland, ME | Portland Plant - Portland, Maine | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Portland-Plant---Portland-Maine/Registered-Nurse--RN----2nd-Shift---Portland--ME_R0502382-1?utm_source=zapply) |
 | **Wash U** | RN Clinical Nurse Coordinator - Otolaryngology | West County - St. Louis, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/West-County---St-Louis-MO/RN-Clinical-Nurse-Coordinator---Otolaryngology_JR99331?utm_source=zapply) |
@@ -152,10 +153,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
 | **Zoetis** | Laboratory Technician - Fermentation 3rd Shift Sunday - Thursday 10:00pm - 6:30am | Lincoln | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Fermentation-3rd-Shift-Sunday---Thursday-10-00pm---6-30am_JR00022428?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264784?utm_source=zapply) |
-| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
+| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Pfizer** | Associate Scientist | United States - New York -... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist_4968807-2?utm_source=zapply) |
-| **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
-| **Eurofins** | Associate Scientist | Lancaster, PA | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167977979?utm_source=zapply) |
+| **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
+| **Eurofins** | Associate Scientist | Lancaster, PA | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167977979?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Wednesday-Sunday) | Columbia, MO | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167975849?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Monday- Friday/Part-Time) | Columbia, MO | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167972409?utm_source=zapply) |
 | **Amgen** | Medical Science Liaison - Obesity and Related Conditions  - Charlotte, NC | North Carolina - Charlotte | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---North-Carolina---Charlotte/Medical-Science-Liaison---Obesity-and-Related-Conditions----Charlotte--NC_R-265116?utm_source=zapply) |
@@ -213,6 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Lab Technician | Cupertino | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200698542/lab-technician?utm_source=zapply) |
 | **Bosch Group** | Lab Technician | Fort Lauderdale, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000166051279?utm_source=zapply) |
 | **LLNL** | Nuclear Science and Radiochemistry - Postdoctoral Researcher | Livermore, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017315676?utm_source=zapply) |
+| **AMETEK** | Mount Prospect Lab Technician, Accelerated Lab IL 60056 | Mount Prospect, US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Mount-Prospect-Lab-Technician%2C-Accelerated-Lab-IL-60056/1456705500/?utm_source=zapply) |
 | **Leidos** | Scientist I - Inhalation Toxicologist Research Scientist | Dayton, OH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Dayton-OH/Scientist-I---Inhalation-Toxicologist-Research-Scientist_R-00181652?utm_source=zapply) |
 | **Boeing** | Test & Evaluation Lab Technician (Associate or Experienced) (2nd Shift) | Smithfield, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Smithfield-PA/Test---Evaluation-Lab-Technician--Associate-or-Experienced---2nd-Shift-_JR2026511754-1?utm_source=zapply) |
 | **Honeywell Aerospace** | Engineering Lab Technician I | Glendale, AZ, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130599?utm_source=zapply) |
@@ -339,9 +341,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Miami** | Central Sterile Processing Technician 2, Full Time | Miami, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100103442/Central-Sterile-Processing-Technician-3-Full-Time?utm_source=zapply) |
 | **Stryker** | Clinical & Quality Systems Associate | Cary, Illinois | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/RAQAC-Coordinator_R577318?utm_source=zapply) |
 | **Pfizer** | Postdoctoral Research Fellow, BioMedicine Design | United States - California -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---California---San-Diego/Postdoctoral-Research-Fellow--BioMedicine-Design_4959541-1?utm_source=zapply) |
+| **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046281?utm_source=zapply) |
 | **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046280?utm_source=zapply) |
 | **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046282?utm_source=zapply) |
-| **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046281?utm_source=zapply) |
 | **Northeastern University** | Takeda Pharmaceuticals – GMA Clinical Science Postdoctoral Research Fellow | Boston, MA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Takeda-Pharmaceuticals---GMA-Clinical-Science-Postdoctoral-Research-Fellow_R143734?utm_source=zapply) |
 | **Boeing** | Instrumentation Technician C | Tukwila, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Instrumentation-Technician-C_JR2026524706-1?utm_source=zapply) |
 | **Advantmed** | Medical Records Technician (Baton Rouge, LA) | Baton Rouge, Louisiana | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://advantmed.workable.com/jobs/C10B724756?utm_source=zapply) |
@@ -371,6 +373,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cencora** | Field Reimbursement Specialist | Remote, Florida | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2611554/Field-Reimbursement-Specialist?utm_source=zapply) |
 | **Calico Labs** | Postdoctoral Fellow, Ruby Lab - Extracellular Matrix in Aging | South San Francisco, CA | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.calicolabs.com/careers/?gh_jid=8953527002&utm_source=zapply) |
 | **Cencora** | Field Reimbursement Specialist | Remote, Ohio | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2619503/Field-Reimbursement-Specialist?utm_source=zapply) |
+| **Vertex Pharmaceuticals** | Spring 2027 Co-Op, Protein Sciences | San Diego, CA | First seen 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Spring-2027-Co-Op--Protein-Sciences_REQ-31303?utm_source=zapply) |
 | **Iterative Health** | Executive Assistant - Office of the CEO | NYC | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/iterativehealth/jobs/4726281006?utm_source=zapply) |
 | **Hearst** | Executive Assistant | Carmel, IN, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hearst/jobs/4471758009?utm_source=zapply) |
 | **Lila Sciences** | Associate Engineer/Engineer I (1st shift) | Cambridge, MA USA | 2026-09-30 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/lilasciences/jobs/4291695009?utm_source=zapply) |
@@ -464,7 +467,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2281 current opportunities from 90 companies**
+**🎯 2290 current opportunities from 91 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
