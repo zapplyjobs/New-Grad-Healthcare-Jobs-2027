@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2317-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1179-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2310-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1178-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-89-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -71,7 +71,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **AstraZeneca** | Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level | Wilmington - DE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966?utm_source=zapply) |
-| **Globus Medical** | Intern | Audubon, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics) | South San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330?utm_source=zapply) |
 | **Cigna** | Bilingual Health Coach (RN or RD) - Evernorth - Sarasota FL | Sarasota, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769?utm_source=zapply) |
 | **Cigna** | Managed Care Resident - Evernorth Remote/Hybrid (Pharma Contracting & Strategy) | United States Work at Home | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth-Remote-Hybrid--Pharma-Contracting---Strategy-_26015017?utm_source=zapply) |
@@ -200,7 +199,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Texas at Austin** | Postdoctoral Fellow - Advanced EOR Formulation and Interface Physics in Nanoporous Rocks (Shale) | PICKLE RESEARCH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Postdoctoral-Fellow---Advanced-EOR-Formulation-and-Interface-Physics-in-Nanoporous-Rocks--Shale-_R_00046881?utm_source=zapply) |
 | **UL Solutions** | Laboratory Technician Apprentice - Process Automation | Northbrook, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11075?utm_source=zapply) |
 | **University of Miami** | Clinical Research Coordinator 1 - Cancer Survivorship, Lifestyle & Behavioral Research | Miami, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100100826/Clinical-Research-Coordinator-1-Cancer-Survivorship-Lifestyle-Behavioral-Research?utm_source=zapply) |
-| **Boys Town** | EEG Lab Assistant (On-Call) | Omaha, NE | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/EEG-Lab-Assistant--On-Call-_REQ-2026-9786?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- Computational Pathology & Spatial AI | USA - Massachusetts - Cambridge | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--Computational-Pathology---Spatial-AI_R418980-1?utm_source=zapply) |
 | **Amazon** | Applied Scientist I, Amazon Lists | Seattle, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists?utm_source=zapply) |
 | **Entegris** | Quality Lab Technician I | Decatur, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Decatur-TX/Quality-Lab-Technician-I_REQ-16425?utm_source=zapply) |
@@ -328,13 +326,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MedVet** | Specialty Departments Veterinary Client Service Representative | Cincinnati, Ohio | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/obleBfw5?utm_source=zapply) |
 | **CACI** | Optician | Danbury, CT, US | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336129-1?utm_source=zapply) |
 | **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
-| **Boys Town** | Research Assistant I - Petro Lab | Omaha, NE | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Research-Assistant-I---Petro-Lab_REQ-2026-9860?utm_source=zapply) |
 | **University of Miami** | Radiologic Technologist 3 | Deerfield Beach, Florida | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100102451/Radiologic-Technologist-1?utm_source=zapply) |
 | **MedVet** | Veterinary Client Service Representative | McMurray, Pennsylvania | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/o73eBfwJ?utm_source=zapply) |
 | **LLNL** | Plant-Microbial Interactions with Cryogenic NanoSIMS - Postdoctoral Researcher | Livermore, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017436676?utm_source=zapply) |
 | **Hims & Hers** | R&D Sterile Compounding Technician | Los Alamitos, California | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hims-and-hers/0c50072c-55fa-49ab-9d80-7db6c5e60928?utm_source=zapply) |
 | **LLNL** | Low Energy Nuclear Physics - Postdoctoral Researcher | Livermore, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017426326?utm_source=zapply) |
-| **Globus Medical** | Contingent Worker-2 | Puerto Rico | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Puerto-Rico/Contingent-Worker-2_JR108484?utm_source=zapply) |
+| **Boys Town** | Clinic Nurse Case Manager- GI & Rheumatology (Part-Time) | Omaha, NE | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Clinic-Nurse-Case-Manager--GI---Rheumatology--Part-Time-_REQ-2026-9878-1?utm_source=zapply) |
 | **Planate Management Group** | Site, Safety and Health Officer | San Jose City, Central Luzon | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4lq?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee - Scalable Agentic AI and High-Performance Computing | Lemont, IL USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Scalable-Agentic-AI-and-High-Performance-Computing_423827?utm_source=zapply) |
 | **Guidehouse** | Patient Care Coordinator | MD, Bethesda | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Patient-Care-Coordinator_47420?utm_source=zapply) |
@@ -342,6 +339,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Miami** | Central Sterile Processing Technician 2, Full Time | Miami, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100103442/Central-Sterile-Processing-Technician-3-Full-Time?utm_source=zapply) |
 | **Stryker** | Clinical & Quality Systems Associate | Cary, Illinois | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/RAQAC-Coordinator_R577318?utm_source=zapply) |
 | **Pfizer** | Postdoctoral Research Fellow, BioMedicine Design | United States - California -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---California---San-Diego/Postdoctoral-Research-Fellow--BioMedicine-Design_4959541-1?utm_source=zapply) |
+| **Globus Medical** | Entry Level Associate Neurophysiologist (Traverse City, MI) | Michigan | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Michigan/Entry-Level-Associate-Neurophysiologist--Traverse-City--MI-_JR108455-1?utm_source=zapply) |
 | **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046281?utm_source=zapply) |
 | **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046280?utm_source=zapply) |
 | **Revvity** | Lab Technologist | Hebron | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Hebron/Lab-Technologist_JR-046282?utm_source=zapply) |
@@ -468,7 +466,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2317 current opportunities from 89 companies**
+**🎯 2310 current opportunities from 89 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
