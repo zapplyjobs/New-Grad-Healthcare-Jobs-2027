@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2308-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/Nursing-1176-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2312-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Nursing-1178-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-91-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse Neonatal ICU | Wichita, KS | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS21109EXTERNALENUS/Registered-Nurse-Neonatal-ICU?utm_source=zapply) |
-| **Ascension** | Registered Nurse Emergency Dept | Williamsport, IN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1322878EXTERNALENUS/Registered-Nurse-Emergency-Dept?utm_source=zapply) |
-| **Ascension** | Patient Care Technician | Kyle, TX | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26451EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
+| **Ascension** | Patient Care Technician | Murfreesboro, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS35628EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
+| **Ascension** | Patient Care Tech Med Surg | Murfreesboro, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS35668EXTERNALENUS/Patient-Care-Tech-Med-Surg?utm_source=zapply) |
+| **Ascension** | Registered Nurse ED | Austin, TX | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1322591EXTERNALENUS/Registered-Nurse-ED?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **Cigna** | Onsite Bilingual Health Coach (RN or RD)- Evernorth- Naples, FL | Marriott - The Ritz-Carlton,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Marriott---The-Ritz-Carlton-Naples-280-Vanderbilt-Beach-Rd--Naples-FL/Onsite-Bilingual-RN-Health-Coach--Evernorth--Naples--FL_26014108?utm_source=zapply) |
 | **Cigna** | Bilingual Health Coach (RN or RD) - Evernorth - Sarasota FL | Sarasota, FL | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769?utm_source=zapply) |
@@ -235,17 +235,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Physical Therapist Acute | Round Rock, TX | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1324801EXTERNALENUS/Physical-Therapist-Acute?utm_source=zapply) |
-| **Ascension** | Licensed Clinical Social Worker | Centerville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29454EXTERNALENUS/Licensed-Clinical-Social-Worker?utm_source=zapply) |
-| **Ascension** | Physical Therapist | Baltimore, MD | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1312060EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
+| **Ascension** | Physical Therapist | Mequon, WI | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS32040EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
+| **Ascension** | Outpatient Pediatric Occupational Therapist | Carmel, IN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38622EXTERNALENUS/Outpatient-Pediatric-Occupational-Therapist?utm_source=zapply) |
+| **Ascension** | Behavioral Health Counselor | Hoffman Estates, IL | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1317165EXTERNALENUS/Behavioral-Health-Counselor?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Saginaw/Bay City, MI | Bay City, Michigan | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bay-City-Michigan/Clinical-Specialist--Joint-Replacement---Saginaw-Bay-City--MI_R580130?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Flint, MI | Flint, Michigan | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flint-Michigan/Clinical-Specialist--Joint-Replacement---Flint--MI_R580134?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Dallas) - Johnson & Johnson MedTech, Circulatory Restoration... | Dallas, Texas, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Dallas-Texas-United-States/Field-Clinical-Specialist--Dallas----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-112486-1?utm_source=zapply) |
-| **Wash U** | Genetic Clinical Counselor I - Pediatrics Genetics | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Genetic-Clinical-Counselor-I---Pediatrics-Genetics_JR98791?utm_source=zapply) |
 | **Wash U** | Massage Therapist (Part-Time) - Student Success | Washington University Danforth | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Massage-Therapist--Part-Time----Student-Success_JR98789?utm_source=zapply) |
+| **Wash U** | Genetic Clinical Counselor I - Pediatrics Genetics | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Genetic-Clinical-Counselor-I---Pediatrics-Genetics_JR98791?utm_source=zapply) |
 | **Leidos** | Military Family Life School Counselor-2026-2027-Elementary | Ridgecrest, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Ridgecrest-CA/Military-Family-Life-School-Counselor-2026-2027-Elementary_R-00199423?utm_source=zapply) |
 | **Leidos** | Military Family Life Counselor - Ft. Wainwright, AK | Fairbanks, AK | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Fairbanks-AK/Military-Family-Life-Counselor---Ft-Wainwright--AK_R-00199384-1?utm_source=zapply) |
 | **Boston Scientific** | Clinical Specialist, SCS - Nashville, TN | Nashville US-TN, United States... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814140629?utm_source=zapply) |
@@ -285,9 +285,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Certified Pharmacy Technician | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29551EXTERNALENUS/Certified-Pharmacy-Technician?utm_source=zapply) |
-| **Ascension** | Diagnostic Radiologist | Baltimore, MD | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420509EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
-| **Ascension** | Family Medicine Physician | Bartlesville, OK | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025430384EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
+| **Ascension** | Patient Care Tech Float | Racine, WI | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS41123EXTERNALENUS/Patient-Care-Tech-Float?utm_source=zapply) |
+| **Ascension** | Neurologist | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453426EXTERNALENUS/Neurologist?utm_source=zapply) |
+| **Ascension** | Urologist | Evansville, IN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26358EXTERNALENUS/Urologist?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
@@ -299,18 +299,18 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Atlantic Health System** | Secretary/Technician - Full Time, Days Mon-Fri 8a-8p, Main PACU, Atlantic Health Overlook... | Summit, NJ, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35272?utm_source=zapply) |
 | **Humana** | Consultative Pharmacy Technician | Remote, Ohio | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-438750/Consultative-Pharmacy-Technician?utm_source=zapply) |
 | **Wellmark, Inc.** | Imaging Specialist | Des Moines, IA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000167744839?utm_source=zapply) |
+| **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98909?utm_source=zapply) |
+| **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Chesterfield, MO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Chesterfield-MO/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98780?utm_source=zapply) |
+| **VSP Vision** | Licensed Optician/Optical Administrator | New York, NY | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/New-York-NY/Licensed-Optician-Optical-Administrator_R-10320?utm_source=zapply) |
+| **VSP Vision** | Provider Administrator | Remote US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Provider-Administrator_R-10319?utm_source=zapply) |
+| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Cigna** | Pharmacy Operations Representative - Accredo - Elmhurst, IL | Elmhurst, IL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Elmhurst-IL/Pharmacy-Operations-Representative---Accredo---Elmhurst--IL_26014506?utm_source=zapply) |
 | **Boys Town** | Audiology Assistant | Omaha, NE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Audiology-Assistant_REQ-2026-9922?utm_source=zapply) |
 | **Boys Town** | Postdoctoral Research Fellow- Human Auditory Development Laboratory | Omaha, NE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Postdoctoral-Research-Fellow_REQ-2026-9951-1?utm_source=zapply) |
-| **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Chesterfield, MO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Chesterfield-MO/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98780?utm_source=zapply) |
 | **Wash U** | Cage Wash Technician - Comparative Medicine | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Cage-Wash-Technician---Comparative-Medicine_JR99302?utm_source=zapply) |
-| **Wash U** | Cage Wash Technician - Comparative Medicine | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Cage-Wash-Technician---Comparative-Medicine_JR99339?utm_source=zapply) |
-| **VSP Vision** | Licensed Optician/Optical Administrator | New York, NY | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/New-York-NY/Licensed-Optician-Optical-Administrator_R-10320?utm_source=zapply) |
-| **VSP Vision** | Provider Administrator | Remote US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Provider-Administrator_R-10319?utm_source=zapply) |
 | **Elevance Health** | Crisis & Referral Specialist (US) | GA-ATLANTA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Crisis---Referral-Specialist--US-_JR215547?utm_source=zapply) |
 | **University of Texas at Austin** | Postdoctoral Fellow, Agentic AI and Health Care | UT MAIN | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Postdoctoral-Fellow--Agentic-AI-and-Health-Care_R_00050417?utm_source=zapply) |
 | **University of Texas at Austin** | Medical Assistant | AUSTIN, TX | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Medical-Assistant_R_00047564?utm_source=zapply) |
-| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Bristol Myers Squibb** | Scientific Advisor Fibrosis/Immunology | Guaynabo - PR - US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Guaynabo---PR---US/Scientific-Advisor-Fibrosis-Immunology_R1608869?utm_source=zapply) |
 | **Lockheed Martin** | Firefighter EMT | Stratford, CT | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
 | **Humana** | Pharmacy Technician | Plant City, Florida | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-431710/Pharmacy-Technician?utm_source=zapply) |
@@ -328,7 +328,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MedVet** | Dermatology Veterinary Assistant | Worthington, Ohio | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/oHjeBfwz?utm_source=zapply) |
 | **MedVet** | Specialty Departments Veterinary Client Service Representative | Cincinnati, Ohio | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/obleBfw5?utm_source=zapply) |
 | **CACI** | Optician | Danbury, CT, US | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336129-1?utm_source=zapply) |
-| **Zoetis** | Technician Specialist | Kalamazoo - Downtown Portage Street | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Downtown-Portage-Street/Technician-Specialist--GDC-_JR00022193?utm_source=zapply) |
 | **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
 | **Boeing** | Instrumentation Technician C | Tukwila, WA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Instrumentation-Technician-C_JR2026513168?utm_source=zapply) |
 | **University of Miami** | Radiologic Technologist 3 | Deerfield Beach, Florida | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100102451/Radiologic-Technologist-1?utm_source=zapply) |
@@ -471,7 +470,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2308 current opportunities from 91 companies**
+**🎯 2312 current opportunities from 91 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
