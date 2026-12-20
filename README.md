@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse Float Acute Care | Tulsa, OK | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1313081EXTERNALENUS/Registered-Nurse-Float-Acute-Care?utm_source=zapply) |
-| **Ascension** | Outpatient Internal Medicine Physician | Boonville, IN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1302681EXTERNALENUS/Outpatient-Internal-Medicine-Physician?utm_source=zapply) |
-| **Ascension** | Licensed Practical Nurse Cardiovascular | Wichita, KS | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1318745EXTERNALENUS/Licensed-Practical-Nurse-Cardiovascular?utm_source=zapply) |
+| **Ascension** | Registered Nurse Float Acute Care | Tulsa, OK | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1313081EXTERNALENUS/Registered-Nurse-Float-Acute-Care?utm_source=zapply) |
+| **Ascension** | Outpatient Internal Medicine Physician | Boonville, IN | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1302681EXTERNALENUS/Outpatient-Internal-Medicine-Physician?utm_source=zapply) |
+| **Ascension** | Licensed Practical Nurse Cardiovascular | Wichita, KS | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1318745EXTERNALENUS/Licensed-Practical-Nurse-Cardiovascular?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **AstraZeneca** | Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level | Wilmington - DE | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966?utm_source=zapply) |
 | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
@@ -233,9 +233,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Physical Therapist | Mequon, WI | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS32040EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
-| **Ascension** | Physical Therapist Acute | Hoffman Estates, IL | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026436216EXTERNALENUS/Physical-Therapist-Acute?utm_source=zapply) |
-| **Ascension** | Physical Therapist | Baltimore, MD | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1312060EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
+| **Ascension** | Physical Therapist | Mequon, WI | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS32040EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
+| **Ascension** | Physical Therapist Acute | Hoffman Estates, IL | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026436216EXTERNALENUS/Physical-Therapist-Acute?utm_source=zapply) |
+| **Ascension** | Physical Therapist | Baltimore, MD | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1312060EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
@@ -283,9 +283,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Patient Care Tech Float | Racine, WI | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS41123EXTERNALENUS/Patient-Care-Tech-Float?utm_source=zapply) |
-| **Ascension** | Urologist | Waco, TX | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420578EXTERNALENUS/Urologist?utm_source=zapply) |
-| **Ascension** | Family Medicine Physician | Tulsa, OK | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1324766EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
+| **Ascension** | Patient Care Tech Float | Racine, WI | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS41123EXTERNALENUS/Patient-Care-Tech-Float?utm_source=zapply) |
+| **Ascension** | Urologist | Waco, TX | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420578EXTERNALENUS/Urologist?utm_source=zapply) |
+| **Ascension** | Family Medicine Physician | Tulsa, OK | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1324766EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
