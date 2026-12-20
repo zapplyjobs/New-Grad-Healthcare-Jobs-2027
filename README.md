@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2299-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2297-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
   <img src="https://img.shields.io/badge/Nursing-1174-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
-  <img src="https://img.shields.io/badge/Companies-88-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-87-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -147,7 +147,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
 | **Amgen** | Medical Science Liaison - Obesity and Related Conditions  - Charlotte, NC | North Carolina - Charlotte | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---North-Carolina---Charlotte/Medical-Science-Liaison---Obesity-and-Related-Conditions----Charlotte--NC_R-265116?utm_source=zapply) |
 | **Eurofins** | Associate Scientist | Lancaster, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167977979?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Wednesday-Sunday) | Columbia, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167975849?utm_source=zapply) |
@@ -156,6 +155,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Mill** | Hardware Lab Technician (Temporary) - 3rd Shift | San Bruno, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765897005?utm_source=zapply) |
 | **Mill** | Hardware Lab Technician (Temporary) - 2nd Shift | San Bruno, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765896005?utm_source=zapply) |
 | **Mill** | Hardware Lab Technician (Temporary) - 1st Shift | San Bruno, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mill/jobs/4765895005?utm_source=zapply) |
+| **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
 | **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
@@ -169,11 +169,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wash U** | Clinical Research Coordinator IV (Hybrid) - Medical Oncology | Washington University Medical | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Clinical-Research-Coordinator-IV--Hybrid----Medical-Oncology_JR99309?utm_source=zapply) |
 | **NOV** | QC Lab Technician | Houston, TX, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46519?utm_source=zapply) |
 | **Smiths Group** | Test Lab Technician - Opportunities on 1st & 2nd shift | 93 Lexington Drive, Laconia,... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000167695460?utm_source=zapply) |
-| **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143853?utm_source=zapply) |
-| **Northeastern University** | Postdoctoral Research Associate, Metrik Lab | Boston, MA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate--Metrik-Lab_R143891?utm_source=zapply) |
 | **University System of New Hampshire** | Project Coordinator - Research Scientist I | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Project-Coordinator---Research-Scientist-I_JR10742?utm_source=zapply) |
 | **University System of New Hampshire** | Postdoctoral Research Associate | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Postdoctoral-Research-Associate_JR10710?utm_source=zapply) |
 | **University System of New Hampshire** | Furey Lab Technician - Adjunct | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Furey-Lab-Technician---Adjunct_JR10904?utm_source=zapply) |
+| **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143853?utm_source=zapply) |
+| **Northeastern University** | Postdoctoral Research Associate, Metrik Lab | Boston, MA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate--Metrik-Lab_R143891?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Research Associate - Kenneth C. Griffin School of Computer Science - LTI | Pittsburgh, PA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Research-Associate---Kenneth-C-Griffin-School-of-Computer-Science---LTI_2025479?utm_source=zapply) |
 | **HPE** | Global SE Lab Technician Services Manager | Sunnyvale, California, United... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Global-SE-Lab-Technician-Services-Manager_1219211-3?utm_source=zapply) |
 | **Bristol Myers Squibb** | Medical Science Liaison, Hematology - Myeloid (N. CA / Nevada) | San Francisco - CA - US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Francisco---CA---US/Medical-Science-Liaison--Hematology---Myeloid--N-CA---Nevada-_R1609566?utm_source=zapply) |
@@ -238,7 +238,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Stryker** | Clinical Specialist, Joint Replacement - Fort Lauderdale, FL | Fort Lauderdale, Florida | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Clinical-Specialist--Joint-Replacement---Fort-Lauderdale--FL_R580481?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Saginaw/Bay City, MI | Bay City, Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bay-City-Michigan/Clinical-Specialist--Joint-Replacement---Saginaw-Bay-City--MI_R580130?utm_source=zapply) |
 | **Stryker** | Clinical Specialist, Joint Replacement - Flint, MI | Flint, Michigan | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flint-Michigan/Clinical-Specialist--Joint-Replacement---Flint--MI_R580134?utm_source=zapply) |
-| **Arkansas Children's** | Patient Access Representative I | Little Rock, R0025081 | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Patient-Access-Representative-I_R0025081?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Dallas) - Johnson & Johnson MedTech, Circulatory Restoration... | Dallas, Texas, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Dallas-Texas-United-States/Field-Clinical-Specialist--Dallas----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-112486-1?utm_source=zapply) |
 | **Wash U** | Genetic Clinical Counselor I - Pediatrics Genetics | Washington University Medical | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Genetic-Clinical-Counselor-I---Pediatrics-Genetics_JR98791?utm_source=zapply) |
 | **Leidos** | Military Family Life School Counselor-2026-2027-Elementary | Ridgecrest, CA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Ridgecrest-CA/Military-Family-Life-School-Counselor-2026-2027-Elementary_R-00199423?utm_source=zapply) |
@@ -464,7 +463,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2299 current opportunities from 88 companies**
+**🎯 2297 current opportunities from 87 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
