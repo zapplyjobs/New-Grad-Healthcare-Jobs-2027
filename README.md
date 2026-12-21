@@ -16,7 +16,7 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2332-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-2330-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
   <img src="https://img.shields.io/badge/Nursing-1189-2F81F7?style=flat&logo=briefcase" height="30" alt="Nursing">
   <img src="https://img.shields.io/badge/Companies-89-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -147,12 +147,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
+| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Eurofins** | Associate Scientist | Lancaster, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167977979?utm_source=zapply) |
 | **Northeastern University** | Postdoctoral Research Associate | Boston, MA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Postdoctoral-Research-Associate_R143859?utm_source=zapply) |
 | **Air Liquide** | Quality Control Lab Technician I | Upper Mount Bethel, PA -... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10105668?utm_source=zapply) |
 | **Pfizer** | Associate Scientist | United States - New York -... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist_4968807-2?utm_source=zapply) |
 | **Illumina** | Clinical Lab Technician 1 | Colorado - Boulder | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Colorado---Boulder/Clinical-Lab-Technician-1_44100-JOB?utm_source=zapply) |
-| **Entegris** | Scientist I, Analytical Chemistry (2nd Shift) | Austin, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Austin-TX/Chemistry-Technician-III--2nd-Shift-_REQ-14646?utm_source=zapply) |
 | **Amgen** | Associate Scientist, Inflammation Research | California - South San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Associate-Scientist--Inflammation-Research_R-264784?utm_source=zapply) |
 | **Zoetis** | Laboratory Technician - Fermentation 3rd Shift Sunday - Thursday 10:00pm - 6:30am | Lincoln | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Fermentation-3rd-Shift-Sunday---Thursday-10-00pm---6-30am_JR00022428?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician l (Wednesday-Sunday) | Columbia, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167975849?utm_source=zapply) |
@@ -282,17 +282,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
+| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Ascension** | Child and Adolescent Psychiatrist | Appleton, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453684EXTERNALENUS/Child-and-Adolescent-Psychiatrist?utm_source=zapply) |
 | **Ascension** | OB/GYN Physician | Evansville, IN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438751EXTERNALENUS/OB-GYN-Physician?utm_source=zapply) |
 | **Ascension** | Diagnostic Radiologist | Baltimore, MD | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455634EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
-| **Elevance Health** | Utilization Management Representative I | 19 Locations | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/ID-MERIDIAN-2888-W-EXCURSION-LN/Utilization-Management-Representative-I_JR211414?utm_source=zapply) |
 | **Globus Medical** | Entry Level Associate Neurophysiologist (Parkersburg, WV/Marietta, OH) | West Virginia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-Level-Associate-Neurophysiologist--Parkersburg--WV-Marietta--OH-_JR108509-2?utm_source=zapply) |
 | **Cigna** | Warehouse Associate Representative- Express Scripts | Whitestown, IN | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Whitestown-IN/Warehouse-Associate-Representative--Express-Scripts_26015066?utm_source=zapply) |
 | **Cigna** | Pharmacy Technician Representative - Accredo | Kent, WA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Kent-WA/Pharmacy-Technician-Representative---Accredo_26013352?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant | New Berlin, WI | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167966680?utm_source=zapply) |
+| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Elevance Health** | Crisis & Referral Specialist (US) | GA-ATLANTA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Crisis---Referral-Specialist--US-_JR215547?utm_source=zapply) |
 | **VSP Vision** | Licensed Optician/Optical Administrator | New York, NY | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/New-York-NY/Licensed-Optician-Optical-Administrator_R-10320?utm_source=zapply) |
 | **VSP Vision** | Provider Administrator | Remote US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Provider-Administrator_R-10319?utm_source=zapply) |
@@ -308,10 +308,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wash U** | Athletic Trainer Clinical - Orthopedic Surgery | Chesterfield, MO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Chesterfield-MO/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98780?utm_source=zapply) |
 | **University of Texas at Austin** | Postdoctoral Fellow, Agentic AI and Health Care | UT MAIN | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Postdoctoral-Fellow--Agentic-AI-and-Health-Care_R_00050417?utm_source=zapply) |
 | **University of Texas at Austin** | Medical Assistant | AUSTIN, TX | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Medical-Assistant_R_00047564?utm_source=zapply) |
-| **NREL** | Postdoctoral Researcher – Separations Engineering | Golden, CO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Separations-Engineering_R14723?utm_source=zapply) |
 | **Wash U** | Cage Wash Technician - Comparative Medicine | Washington University Medical | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Cage-Wash-Technician---Comparative-Medicine_JR99302?utm_source=zapply) |
 | **Wellmark, Inc.** | Imaging Specialist | Des Moines, IA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000167744839?utm_source=zapply) |
 | **Lockheed Martin** | Firefighter EMT | Stratford, CT | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
+| **Elevance Health** | Outreach Care Specialist (Korean Preferred) | 10 Locations | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-TAMPA-5411-SKYCENTER-DR-STE-700--800/Outreach-Care-Specialist_JR213821?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee - Computational Science | Lemont, IL USA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Computational-Science_423882?utm_source=zapply) |
 | **Delta Dental** | Dental Auditor | Okemos, MI | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Dental-Auditor_JR101567?utm_source=zapply) |
 | **Humana** | Pharmacy Technician | Plant City, Florida | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-431710/Pharmacy-Technician?utm_source=zapply) |
@@ -345,6 +345,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Pfizer** | Postdoctoral Research Fellow, BioMedicine Design | United States - California -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---California---San-Diego/Postdoctoral-Research-Fellow--BioMedicine-Design_4959541-1?utm_source=zapply) |
 | **Stryker** | Clinical & Quality Systems Associate | Cary, Illinois | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/RAQAC-Coordinator_R577318?utm_source=zapply) |
 | **Northeastern University** | Takeda Pharmaceuticals – GMA Clinical Science Postdoctoral Research Fellow | Boston, MA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Takeda-Pharmaceuticals---GMA-Clinical-Science-Postdoctoral-Research-Fellow_R143734?utm_source=zapply) |
+| **Boeing** | Instrumentation Technician C | Tukwila, WA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Instrumentation-Technician-C_JR2026524706-1?utm_source=zapply) |
 | **Advantmed** | Medical Records Technician (Baton Rouge, LA) | Baton Rouge, Louisiana | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://advantmed.workable.com/jobs/C10B724756?utm_source=zapply) |
 | **Advantmed** | Medical Records Technician (Middlesex, NJ) | East Brunswick, New Jersey | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://advantmed.workable.com/jobs/6DF7C198C5?utm_source=zapply) |
 | **Advantmed** | Medical Records Technician (Orleans, LA) | New Orleans, Louisiana | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://advantmed.workable.com/jobs/DDDD7C2791?utm_source=zapply) |
@@ -465,7 +466,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2332 current opportunities from 89 companies**
+**🎯 2330 current opportunities from 89 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
