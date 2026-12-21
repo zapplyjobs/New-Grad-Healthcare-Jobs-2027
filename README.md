@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse NICU | Austin, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1321654EXTERNALENUS/Registered-Nurse-NICU?utm_source=zapply) |
-| **Ascension** | Licensed Practical Nurse Cardiology | Destin, FL | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS30095EXTERNALENUS/Licensed-Practical-Nurse-Cardiology?utm_source=zapply) |
-| **Ascension** | Registered Nurse ICU Float | Nashville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40810EXTERNALENUS/Registered-Nurse-ICU-Float?utm_source=zapply) |
+| **Ascension** | Registered Nurse NICU | Austin, TX | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1321654EXTERNALENUS/Registered-Nurse-NICU?utm_source=zapply) |
+| **Ascension** | Licensed Practical Nurse Cardiology | Destin, FL | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS30095EXTERNALENUS/Licensed-Practical-Nurse-Cardiology?utm_source=zapply) |
+| **Ascension** | Registered Nurse ICU Float | Nashville, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40810EXTERNALENUS/Registered-Nurse-ICU-Float?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **Cigna** | Onsite Bilingual Health Coach (RN or RD)- Evernorth- Naples, FL | Marriott - The Ritz-Carlton,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Marriott---The-Ritz-Carlton-Naples-280-Vanderbilt-Beach-Rd--Naples-FL/Onsite-Bilingual-RN-Health-Coach--Evernorth--Naples--FL_26014108?utm_source=zapply) |
 | **Cigna** | Bilingual Health Coach (RN or RD) - Evernorth - Sarasota FL | Sarasota, FL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769?utm_source=zapply) |
@@ -287,9 +287,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Patient Service Representative Clinic | Franklin, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29478EXTERNALENUS/Patient-Service-Representative-Clinic?utm_source=zapply) |
-| **Ascension** | Home Health Aide | Chattanooga, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22046EXTERNALENUS/Home-Health-Aide?utm_source=zapply) |
-| **Ascension** | Neurohospitalist | Baltimore, MD | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420495EXTERNALENUS/Neurohospitalist?utm_source=zapply) |
+| **Ascension** | Patient Service Representative Clinic | Franklin, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29478EXTERNALENUS/Patient-Service-Representative-Clinic?utm_source=zapply) |
+| **Ascension** | Home Health Aide | Chattanooga, TN | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22046EXTERNALENUS/Home-Health-Aide?utm_source=zapply) |
+| **Ascension** | Neurohospitalist | Baltimore, MD | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420495EXTERNALENUS/Neurohospitalist?utm_source=zapply) |
 | **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
