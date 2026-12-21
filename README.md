@@ -285,7 +285,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
+| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Ascension** | Pediatric Infectious Disease | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS24932EXTERNALENUS/Pediatric-Infectious-Disease?utm_source=zapply) |
 | **Ascension** | Pediatric Endocrinologist | Indianapolis, IN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438776EXTERNALENUS/Pediatric-Endocrinologist?utm_source=zapply) |
 | **Ascension** | Foot Ankle Orthopedist | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1299224EXTERNALENUS/Foot-Ankle-Orthopedist?utm_source=zapply) |
