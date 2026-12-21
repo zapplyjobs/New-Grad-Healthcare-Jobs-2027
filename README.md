@@ -283,7 +283,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
+| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Ascension** | Patient Service Representative Clinic | Franklin, TN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29478EXTERNALENUS/Patient-Service-Representative-Clinic?utm_source=zapply) |
 | **Ascension** | Diagnostic Radiologist | Baltimore, MD | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420509EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Wichita, KS | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453860EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
