@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | NP Cardiology | Columbia, TN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38253EXTERNALENUS/NP-Cardiology?utm_source=zapply) |
-| **Ascension** | Registered Nurse Cardiac Med Surg | Panama City, FL | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1304532EXTERNALENUS/Registered-Nurse-Cardiac-Med-Surg?utm_source=zapply) |
-| **Ascension** | Patient Care Technician | Kyle, TX | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26046EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
+| **Ascension** | NP Cardiology | Columbia, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38253EXTERNALENUS/NP-Cardiology?utm_source=zapply) |
+| **Ascension** | Registered Nurse Cardiac Med Surg | Panama City, FL | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1304532EXTERNALENUS/Registered-Nurse-Cardiac-Med-Surg?utm_source=zapply) |
+| **Ascension** | Patient Care Technician | Kyle, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26046EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1?utm_source=zapply) |
 | **Cigna** | Onsite Bilingual Health Coach (RN or RD)- Evernorth- Naples, FL | Marriott - The Ritz-Carlton,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Marriott---The-Ritz-Carlton-Naples-280-Vanderbilt-Beach-Rd--Naples-FL/Onsite-Bilingual-RN-Health-Coach--Evernorth--Naples--FL_26014108?utm_source=zapply) |
 | **Cigna** | Bilingual Health Coach (RN or RD) - Evernorth - Sarasota FL | Sarasota, FL | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769?utm_source=zapply) |
@@ -288,9 +288,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Diagnostic Radiologist | Baltimore, MD | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420509EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
-| **Ascension** | Hematology Oncology Physician | Newburgh, IN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438803EXTERNALENUS/Hematology-Oncology-Physician?utm_source=zapply) |
-| **Ascension** | Radiology Technologist | Nashville, TN | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26402EXTERNALENUS/Radiology-Technologist?utm_source=zapply) |
+| **Ascension** | Diagnostic Radiologist | Baltimore, MD | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420509EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
+| **Ascension** | Hematology Oncology Physician | Newburgh, IN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438803EXTERNALENUS/Hematology-Oncology-Physician?utm_source=zapply) |
+| **Ascension** | Radiology Technologist | Nashville, TN | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26402EXTERNALENUS/Radiology-Technologist?utm_source=zapply) |
 | **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Eurofins** | Molecular Medical Technologist (Part-Time) | Louisville, KY | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167971870?utm_source=zapply) |
 | **Eurofins** | Laboratory Assistant (Tuesday-Saturday) | Lancaster, PA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167969109?utm_source=zapply) |
