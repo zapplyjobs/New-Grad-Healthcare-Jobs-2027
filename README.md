@@ -286,7 +286,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 36m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
+| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Ascension** | Primary Care Family Medicine Physician | Jacksonville, FL | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1281682EXTERNALENUS/Primary-Care-Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | Foot Ankle Orthopedist | Austin, TX | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1299224EXTERNALENUS/Foot-Ankle-Orthopedist?utm_source=zapply) |
 | **Ascension** | Rehabilitation Services Technician | Carmel, IN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38613EXTERNALENUS/Rehabilitation-Services-Technician?utm_source=zapply) |
