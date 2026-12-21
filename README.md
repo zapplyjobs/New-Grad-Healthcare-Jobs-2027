@@ -285,7 +285,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
+| **Elevance Health** | Clinical Review Nurse I- Medicare Part A | 4 Locations | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NY-EAST-SYRACUSE-5000-BRITTONFIELD-PKWY-STE-100/Clinical-Review-Nurse-I--Medicare-Part-A_JR211221?utm_source=zapply) |
 | **Ascension** | Cardiovascular Surgeon Physician | Milwaukee, WI | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS18222EXTERNALENUS/Cardiovascular-Surgeon-Physician?utm_source=zapply) |
 | **Ascension** | Hematology Oncology Physician | Newburgh, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438803EXTERNALENUS/Hematology-Oncology-Physician?utm_source=zapply) |
 | **Ascension** | Diagnostic Radiologist | Georgetown, TX | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS21508EXTERNALENUS/Diagnostic-Radiologist?utm_source=zapply) |
