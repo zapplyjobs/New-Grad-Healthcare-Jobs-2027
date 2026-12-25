@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-7637-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3658-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-7638-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3657-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
   <img src="https://img.shields.io/badge/Companies-102-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -76,8 +76,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Patient Care Technician | Kyle, TX | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26443EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
 | **CVS Health** | Pharmacy Intern | OR - Portland | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OR---Portland/Pharmacy-Intern_R1000165?utm_source=zapply) |
 | **CVS Health** | Pharmacy Intern - Grad | 03340 - Ohio CVS Stores, L.L.C. | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/03340---Ohio-CVS-Stores-LLC/Pharmacy-Intern---Grad_R1140109-1?utm_source=zapply) |
-| **LabCorp** | PRN Phlebotomist-Third Shift | Racine WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Racine-WI/PRN-Phlebotomist-Third-Shift_2642696?utm_source=zapply) |
 | **CVS Health** | Pharmacy Intern | VA - Richlands | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Richlands/Pharmacy-Intern_R1140284?utm_source=zapply) |
+| **LabCorp** | PRN Phlebotomist-Third Shift | Racine WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Racine-WI/PRN-Phlebotomist-Third-Shift_2642696?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | Albuquerque, NM | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Albuquerque-NM/Patient-Care-Technician---PCT_R0282382?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | Indianapolis, IN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Indianapolis-IN/Patient-Care-Technician---PCT_R0281009-1?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | CA303 FMCNA Anaheim - Clinic | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/CA303-FMCNA-Anaheim---Clinic/Patient-Care-Technician---PCT-CCHT---Dialysis_R0280869?utm_source=zapply) |
@@ -100,6 +100,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | PHARMACY/PHARMCST-INTERN | Bellevue, NE, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265499?utm_source=zapply) |
 | **Atlantic Health System** | Registered Nurse, Full Time, Days - AMG Internal Med - Morristown | Morristown, NJ, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33761?utm_source=zapply) |
 | **Oscar Health** | Bilingual Registered Nurse - Oscar Virtual Care | Remote (Texas) | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://oscarhealth.com/careers/jobs?gh_jid=8471265&utm_source=zapply) |
+| **Moderna** | Intern, Infectious Disease Epidemiology | Cambridge, Massachusetts,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Infectious-Disease-Epidemiology_R19878?utm_source=zapply) |
+| **Moderna** | 2027 Intern, TMF Systems & Operations | Cambridge, Massachusetts,... | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220?utm_source=zapply) |
 | **Guidehouse** | Clinical Denials RN | Remote | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Clinical-Denials-RN_47755?utm_source=zapply) |
 | **Boys Town** | Registered Nurse (RN) Child & Adolescent Psychiatry Clinic (Part-Time) | Omaha, NE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/RN---Child---Adolescent-Psychiatry-Clinic--Part-Time-_REQ-2026-9915-1?utm_source=zapply) |
 | **Boys Town** | LPN - Child & Adolescent Psychiatry Clinic (Part-Time) | Omaha, NE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/LPN---Child---Adolescent-Psychiatry-Clinic--Part-Time-_REQ-2026-9174?utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HP Inc** | Chemical Engineer / Chemist Postdoctoral Intern | Corvallis, Oregon, United... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Electrical-Hardware-Engineering-Intern_UNI4765-1?utm_source=zapply) |
 | **HNTB** | New Grad Scientist I - Summer 2027 - Central Division (For Current/Returning HNTB Interns Only) | Dallas, TX | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Dallas-TX/New-Grad-Scientist-I---Summer-2027---Central-Division--For-Current-Returning-HNTB-Interns-Only-_R-31129-1?utm_source=zapply) |
 | **HPE** | HPE Labs - Systems Architecture Lab Research Associate Intern | Milpitas, California, United... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728?utm_source=zapply) |
-| **Intuitive** | Learning Experience Research Intern | Sunnyvale, CA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000162406479?utm_source=zapply) |
-| **Amgen** | Grad Intern - Clinical Science, Late Stage Oncology (Summer 2027) | United States - Remote | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
+| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
 | **LabCorp** | Hospital Lab Assistant | Tulsa OK | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Hospital-Lab-Assistant_2645327?utm_source=zapply) |
 | **Eurofins** | Scientist I - LC/MS- Environment Testing | South Bend, IN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168847034?utm_source=zapply) |
@@ -301,7 +301,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Humana** | Manager, Utilization Management Behavioral Health | Remote, Virginia | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-439531/Manager-Utilization-Management-Behavioral-Health?utm_source=zapply) |
 | **Trinzic** | Child and Youth Behavioral School Military and Family Life Counselor (CYBS-MFLC) - TEXAS | San Antonio Texas | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/San-Antonio-Texas/Child-and-Youth-Behavioral-School-Military-and-Family-Life-Counselor--CYBS-MFLC----TEXAS_R3001444?utm_source=zapply) |
 | **CVS Health** | Medicare Non Par Appeals Nurse Consultant - WEEKEND | CT - Work from home | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Medicare-Non-Par-Appeals-Nurse-Consultant---WEEKEND_R1108207-1?utm_source=zapply) |
-| **Arkansas Children's** | Patient Access Representative I | Little Rock, R0025081 | First seen 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Patient-Access-Representative-I_R0025081?utm_source=zapply) |
+| **Arkansas Children's** | Patient Access Representative I | Little Rock, R0025081 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Patient-Access-Representative-I_R0025081?utm_source=zapply) |
 | **CVS Health** | Behavioral Health Specialist Fellow (MSW) (LSW) | IA - Davenport | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IA---Davenport/Behavioral-Health-Specialist-Fellow--MSW---LSW-_R1120556?utm_source=zapply) |
 | **Johnson & Johnson** | Field Clinical Specialist (Memphis) - Johnson & Johnson MedTech, Circulatory Restoration... | Memphis, Tennessee, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Memphis-Tennessee-United-States-of-America/Field-Clinical-Specialist--Memphis----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-113120-1?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Medical Information Specialist - Nurse I | Morrisville, North Carolina, USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/Medical-Information-Specialist--I_R-01376018?utm_source=zapply) |
@@ -339,8 +339,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Family Medicine Physician | Greenfield, WI | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455435EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | OB/GYN Hospitalist | Austin, TX | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025428260EXTERNALENUS/OB-GYN-Hospitalist?utm_source=zapply) |
 | **CVS Health** | Pharmacy Manager | OH - Olmsted Falls | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Olmsted-Falls/Pharmacy-Manager_R1139255?utm_source=zapply) |
-| **CVS Health** | Pharmacy Manager | OH - London | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---London/Pharmacy-Manager_R1139372?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | CO - Edgewater | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CO---Edgewater/Pharmacy-Technician_R1140160?utm_source=zapply) |
+| **CVS Health** | Pharmacy Manager | OH - London | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---London/Pharmacy-Manager_R1139372?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | CO - Edgewater | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CO---Edgewater/Pharmacy-Technician_R1140160?utm_source=zapply) |
 | **LabCorp** | Phlebotomist | New York NY | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/New-York-NY/Phlebotomist_2624425-1?utm_source=zapply) |
 | **LabCorp** | Clinical Laboratory Technologist - Microbiology | Dublin OH | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Dublin-OH/Clinical-Laboratory-Technologist---Microbiology_2642279?utm_source=zapply) |
 | **LabCorp** | Phlebotomist Float | Hackettstown, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Hackettstown-NJ/Phlebotomist-Float_2624938?utm_source=zapply) |
@@ -384,7 +384,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LLNL** | Physical Vapor Deposition - Postdoctoral Researcher | Livermore, CA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017595846?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Investigator Site Services Assistant | Covington, Kentucky - USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covington-Kentucky---USA/Investigator-Site-Services-Assistant_R-01377051?utm_source=zapply) |
 | **LLNL** | Extreme Environments Materials Science - Postdoctoral Researcher | Livermore, CA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017595657?utm_source=zapply) |
-| **AbbVie** | Specialty Representative, Urology, Oncology, Women's Health - Boise, ID | Boise, ID | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017592476?utm_source=zapply) |
+| **AbbVie** | Specialty Representative, Urology, Oncology, Women's Health - Boise, ID | Boise, ID | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017592476?utm_source=zapply) |
 | **University System of New Hampshire** | Head Football Athletic Trainer | University of New Hampshire – Main | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Head-Football-Athletic-Trainer_JR10860-1?utm_source=zapply) |
 | **Elevance Health** | Clinical Service Assistant – Call Center | CO-DENVER, 700 BROADWAY | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/CO-DENVER-700-BROADWAY/Clinical-Service-Assistant---Call-Center_JR214418?utm_source=zapply) |
 | **Elevance Health** | Care Consultant Sr | MD-HANOVER | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/MD-HANOVER-7550-TEAGUE-RD-STE-500/Care-Consultant-Sr_JR206221-1?utm_source=zapply) |
@@ -518,7 +518,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 7637 current opportunities from 102 companies**
+**🎯 7638 current opportunities from 102 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
