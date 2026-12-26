@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-5841-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2916-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
-  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-5824-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2917-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Companies-99-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -82,7 +82,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fresenius Medical Care** | Patient Care Technician - PCT | West Allis, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/West-Allis-WI/Patient-Care-Technician---PCT_R0281793?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT - Training Provided | Latrobe, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Latrobe-PA/Patient-Care-Technician---PCT---Training-Provided_R0282460?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician | Mayfield, KY, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mayfield-KY-USA/Patient-Care-Technician_R0281961?utm_source=zapply) |
-| **Genentech** | 2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development... | South San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-133190?utm_source=zapply) |
 | **Wash U** | RN Clinical Nurse Coordinator - Psychiatry | Washington University Medical | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/RN-Clinical-Nurse-Coordinator---Psychiatry_JR99429?utm_source=zapply) |
 | **Cigna** | Bilingual LVN | Clinic - Schlumberger | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Clinic---Schlumberger---7220-I-20-Frontage---Midland-TX/Bilingual-LVN_26015508?utm_source=zapply) |
 | **Abbott** | Registered Nurse - Patient Educator (PRN) Immediate Openings - Douglassville, PA | United States - Pennsylvania -... | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Pennsylvania---Reading/Registered-Nurse---Patient-Educator--PRN--Immediate-Openings---Douglassville--PA_31170595?utm_source=zapply) |
@@ -95,8 +94,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | PHARMACY/PHARMCST-INTERN | Anna, TX, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/236338?utm_source=zapply) |
 | **MedVet** | Internal Medicine Registered Veterinary Technician | Worthington, Ohio | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/oSfgBfwI?utm_source=zapply) |
 | **LabCorp** | Specimen Accessioner PRN | Chesapeake VA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Chesapeake-VA/Specimen-Accessioner-PRN_2644677?utm_source=zapply) |
-| **Genentech** | 2027 Fall Intern -  Pharma Technical Development Program - Purification, Microbiology, and... | South San Francisco | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079?utm_source=zapply) |
-| **Genentech** | 2027 Summer Intern - Synthetic Molecule Pharmaceutics | South San Francisco | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern---Synthetic-Molecule-Pharmaceutics_202612-133057?utm_source=zapply) |
 | **Guidehouse** | Clinical Denials RN | Remote | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Clinical-Denials-RN_47755?utm_source=zapply) |
 | **Tyson Foods** | Nurse RN-Enid OK- 54 th Street | 54th St Enid Plant - Enid, Oklahoma | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/54th-St-Enid-Plant---Enid-Oklahoma/Nurse-RN-Enid-OK--54-th-Street_R0503164?utm_source=zapply) |
 | **Boys Town** | Registered Nurse (RN) Child & Adolescent Psychiatry Clinic (Part-Time) | Omaha, NE | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/RN---Child---Adolescent-Psychiatry-Clinic--Part-Time-_REQ-2026-9915-1?utm_source=zapply) |
@@ -106,6 +103,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kroger** | Pharmacy Student Intern - Nashville Division (Greater Knoxville Locations) | Knoxville, TN, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/227764?utm_source=zapply) |
 | **Kroger** | PHARMACY/PHARMCST-INTERN | Bellevue, NE, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265499?utm_source=zapply) |
 | **Oscar Health** | Bilingual Registered Nurse - Oscar Virtual Care | Remote (Texas) | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://oscarhealth.com/careers/jobs?gh_jid=8471265&utm_source=zapply) |
+| **Genentech** | 2027 Summer Intern -  Early Clinical Development-Clinical Operations | South San Francisco | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern----Early-Clinical-Development-Clinical-Operations_202612-132938?utm_source=zapply) |
+| **Genentech** | 2027 Fall Intern - Pharma Technical Development Program - Cell Therapy Analytical Development... | South San Francisco | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-Therapy-Analytical-Development--Ophthalmology---RPE-Characterization-_202612-132620?utm_source=zapply) |
+| **Genentech** | 2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology | South San Francisco | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Hybrid-position-in-Computational-Biology-and-Research-Oncology_202611-130351?utm_source=zapply) |
 | **Cigna** | Pharmacy Technician - Accredo - Orlando, FL - Overnight Shift | Orlando, FL | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Orlando-FL/Pharmacy-Technician---Accredo---Orlando--FL---Overnight-Shift_26015299?utm_source=zapply) |
 | **Sherwin-Williams** | Quality Control Lab Technician - Overnight Shift | Kankakee, IL, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631919?utm_source=zapply) |
 | **Albertsons** | Pharmacy Student Intern | Lafayette, LA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806257?utm_source=zapply) |
@@ -409,11 +409,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Delta Dental** | Dental Auditor | Okemos, MI | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Dental-Auditor_JR101567?utm_source=zapply) |
 | **University of Texas at Austin** | Athletic Trainer Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Athletic-Trainer-Assistant_R_00050509?utm_source=zapply) |
 | **Lockheed Martin** | Firefighter EMT | Stratford, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
+| **Oracle** | Pharmacy Executive | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354420?utm_source=zapply) |
 | **WSP** | Project Manager - Industrial Hygiene | Chicago, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26657?utm_source=zapply) |
 | **Intuitive** | da Vinci Specialist - Baltimore MD | Baltimore, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000167423359?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2023679?utm_source=zapply) |
 | **AeroVironment** | Postdoctoral Researcher in Spacecraft Control and Robotics | Albuquerque, NM | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Postdoctoral-Researcher-in-Spacecraft-Control-and-Robotics_9537?utm_source=zapply) |
-| **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -500,7 +500,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 5841 current opportunities from 98 companies**
+**🎯 5824 current opportunities from 99 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
