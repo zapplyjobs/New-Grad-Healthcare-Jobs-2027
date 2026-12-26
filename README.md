@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
 | **Ascension** | Patient Care Technician | Kyle, TX | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS26451EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
 | **Ascension** | Physical Therapist Inpatient | Elk Grove Village, IL | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1310769EXTERNALENUS/Physical-Therapist-Inpatient?utm_source=zapply) |
 | **Ascension** | Registered Nurse Neonatal ICU | Wichita, KS | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS21109EXTERNALENUS/Registered-Nurse-Neonatal-ICU?utm_source=zapply) |
@@ -269,9 +269,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
-| **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
-| **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
+| **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
 | **Ascension** | Pharmacy Technician | Nashville, TN | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS44647EXTERNALENUS/Pharmacy-Technician?utm_source=zapply) |
 | **Ascension** | Pulmonologist | Tulsa, OK | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1292709EXTERNALENUS/Pulmonologist?utm_source=zapply) |
 | **Ascension** | Athletic Trainer | Wichita, KS | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS17676EXTERNALENUS/Athletic-Trainer?utm_source=zapply) |
