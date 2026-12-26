@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
 | **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
