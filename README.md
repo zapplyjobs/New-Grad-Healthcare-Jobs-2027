@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-5969-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3048-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-5975-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3047-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
   <img src="https://img.shields.io/badge/Companies-99-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,12 +65,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
-| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
-| **Highmark Health** | Graduate Nurse 7A Neurovascular Telemetry, Allegheny General | Pittsburgh PA, 15212 | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-7A-Neurovascular-Telemetry--Allegheny-General_J290744-1?utm_source=zapply) |
-| **Highmark Health** | Graduate Nurse Emergency, Allegheny General | Pittsburgh PA, 15212 | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-Emergency--Allegheny-General_J290630?utm_source=zapply) |
-| **Highmark Health** | RN - ICU (36 hours, Rotational) Canonsburg | Canonsburg PA, 15317 | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--36-hours--Rotational--Canonsburg_J292858?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) WV SOUTH CHARLESTON 02036... | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WV-SOUTH-CHARLESTON-02036-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2685159?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) IN SPENCER 00996 WAL-MART | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IN-SPENCER-00996-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2660790?utm_source=zapply) |
+| **Walmart** | Pharmacy Pre-Grad Intern - WM | (USA) TX EDINBURG 00429 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-EDINBURG-00429-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2665314?utm_source=zapply) |
+| **Highmark Health** | Graduate Nurse 7A Neurovascular Telemetry, Allegheny General | Pittsburgh PA, 15212 | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-7A-Neurovascular-Telemetry--Allegheny-General_J290744-1?utm_source=zapply) |
+| **Highmark Health** | Graduate Nurse Emergency, Allegheny General | Pittsburgh PA, 15212 | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-Emergency--Allegheny-General_J290630?utm_source=zapply) |
+| **Highmark Health** | RN - ICU (36 hours, Rotational) Canonsburg | Canonsburg PA, 15317 | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--36-hours--Rotational--Canonsburg_J292858?utm_source=zapply) |
 | **LabCorp** | Medical Technologist - Casual/PRN | Fairhope AL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Fairhope-AL/Medical-Technologist---Casual-PRN_2625414?utm_source=zapply) |
 | **Ascension** | Graduate Nurse Resident | Evansville, IN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10051EXTERNALENUS/Graduate-Nurse-Resident?utm_source=zapply) |
 | **Ascension** | Graduate Nurse Residency | Indianapolis, IN | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10035EXTERNALENUS/Graduate-Nurse-Residency?utm_source=zapply) |
@@ -119,6 +119,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MedVet** | Veterinary Client Services Representative - Part-Time: Overnights | Dayton, Ohio | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/ohcfBfw3?utm_source=zapply) |
 | **Merck & Co.** | 2027 Future Talent Program - Global Medical Affairs - Intern | USA - Pennsylvania - North Wales | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Global-Medical-Affairs---Intern_R413092?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1?utm_source=zapply) |
+| **Vertex Pharmaceuticals** | Summer 2027 Intern, Statistical Programming (Remote) | Boston, MA | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Seguin-Plant---Seguin-Texas/Registered-Nurse--RN----2nd-Shift---Seguin--TX_R0502495-2?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Portland, ME | Portland Plant - Portland, Maine | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Portland-Plant---Portland-Maine/Registered-Nurse--RN----2nd-Shift---Portland--ME_R0502382-1?utm_source=zapply) |
 | **Wash U** | RN Clinical Nurse Coordinator - Otolaryngology | West County - St. Louis, MO | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/West-County---St-Louis-MO/RN-Clinical-Nurse-Coordinator---Otolaryngology_JR99331?utm_source=zapply) |
@@ -174,7 +175,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
+| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **LabCorp** | Hospital Lab Assistant | Tulsa OK | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Hospital-Lab-Assistant_2645327?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
 | **Wash U** | Postdoctoral Research Associate - Physics | Washington University Danforth | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Postdoctoral-Research-Associate---Physics_JR99411?utm_source=zapply) |
@@ -314,9 +315,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
-| **Walmart** | Vision Center Manager | (USA) MN WOODBURY 02643 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/Vision-Center-Manager_R-2743232?utm_source=zapply) |
-| **Walmart** | (USA) Certified Vision Center Manager - ABO | (USA) MN WOODBURY 02643 WM SUPER | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MN-WOODBURY-02643-WM-SUPERCENTER/XMLNAME--USA--Certified-Vision-Center-Manager---ABO_R-2743226?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
+| **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
 | **LabCorp** | Clinical Laboratory Technologist Trainee – Histology | Shelton CT | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Clinical-Laboratory-Technologist-Trainee---Histology_2642746?utm_source=zapply) |
 | **Ascension** | Child & Adolescent Psychiatrist | Appleton, WI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22067EXTERNALENUS/Child-Adolescent-Psychiatrist?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Oshkosh, WI | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1298988EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
@@ -388,6 +389,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **NREL** | Postdoctoral Researcher – Systems and Synthetic Biology for Critical Mineral Recovery | Golden, CO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Systems-and-Synthetic-Biology-for-Critical-Mineral-Recovery_R14490?utm_source=zapply) |
 | **NREL** | Postdoctoral Researcher - Power Electronics | Golden, CO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Power-Electronics_R14606?utm_source=zapply) |
 | **NREL** | Postdoctoral Researcher – Modeling, Optimization, and Control of Aeromechanical Systems | Boulder, CO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Boulder-CO/Postdoctoral-Researcher---Modeling--Optimization--and-Control-of-Aeromechanical-Systems_R14693?utm_source=zapply) |
+| **Emerson Electric** | Business Development Manager – Medical | Novi, MI, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012543?utm_source=zapply) |
 | **Ford Motor Company** | Occupational Health Nurse - KTP | Louisville, KY, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74935?utm_source=zapply) |
 | **MedVet** | Veterinary Client Service Representative | Sunset, Utah | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/o1OfBfwp?utm_source=zapply) |
 | **Hims & Hers** | Safety Specialist | Mesa, Arizona | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hims-and-hers/cc6be524-7a0b-48d1-beec-d7a50cb0c8f5?utm_source=zapply) |
@@ -410,7 +412,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Delta Dental** | Dental Auditor | Okemos, MI | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Dental-Auditor_JR101567?utm_source=zapply) |
 | **University of Texas at Austin** | Athletic Trainer Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Athletic-Trainer-Assistant_R_00050509?utm_source=zapply) |
 | **Lockheed Martin** | Firefighter EMT | Stratford, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
-| **Oracle** | Pharmacy Executive | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354420?utm_source=zapply) |
 | **WSP** | Project Manager - Industrial Hygiene | Chicago, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26657?utm_source=zapply) |
 | **Intuitive** | da Vinci Specialist - Baltimore MD | Baltimore, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000167423359?utm_source=zapply) |
 | **AeroVironment** | Postdoctoral Researcher in Spacecraft Control and Robotics | Albuquerque, NM | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Postdoctoral-Researcher-in-Spacecraft-Control-and-Robotics_9537?utm_source=zapply) |
@@ -500,7 +501,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 5969 current opportunities from 99 companies**
+**🎯 5975 current opportunities from 99 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
