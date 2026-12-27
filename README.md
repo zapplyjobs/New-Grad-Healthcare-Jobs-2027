@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 56m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
 | **Ascension** | Registered Nurse ICU | Tulsa, OK | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS27680EXTERNALENUS/Registered-Nurse-ICU?utm_source=zapply) |
 | **Ascension** | Assistant Manager Registered Nurse | Boonville, IN | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS33066EXTERNALENUS/Assistant-Manager-Registered-Nurse?utm_source=zapply) |
 | **Ascension** | Registered Nurse PACU Recovery | Indianapolis, IN | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS42138EXTERNALENUS/Registered-Nurse-PACU-Recovery?utm_source=zapply) |
@@ -266,7 +266,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
 | **Ascension** | Patient Service Representative | Columbia, MD | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS44989EXTERNALENUS/Patient-Service-Representative?utm_source=zapply) |
 | **Ascension** | Certified Medical Assistant | Nashville, TN | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45204EXTERNALENUS/Certified-Medical-Assistant?utm_source=zapply) |
 | **Ascension** | Pediatric General Surgeon | Indianapolis, IN | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026438780EXTERNALENUS/Pediatric-General-Surgeon?utm_source=zapply) |
