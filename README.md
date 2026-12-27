@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
-| **Ascension** | Patient Care Tech Med Surg | Murfreesboro, TN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS35668EXTERNALENUS/Patient-Care-Tech-Med-Surg?utm_source=zapply) |
-| **Ascension** | Registered Nurse NICU | Pensacola, FL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29114EXTERNALENUS/Registered-Nurse-NICU?utm_source=zapply) |
-| **Ascension** | Registered Nurse Neurology | Nashville, TN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45189EXTERNALENUS/Registered-Nurse-Neurology?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
+| **Ascension** | Patient Care Tech Med Surg | Murfreesboro, TN | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS35668EXTERNALENUS/Patient-Care-Tech-Med-Surg?utm_source=zapply) |
+| **Ascension** | Registered Nurse NICU | Pensacola, FL | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29114EXTERNALENUS/Registered-Nurse-NICU?utm_source=zapply) |
+| **Ascension** | Registered Nurse Neurology | Nashville, TN | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45189EXTERNALENUS/Registered-Nurse-Neurology?utm_source=zapply) |
 | **Highmark Health** | Graduate Nurse 7A Neurovascular Telemetry, Allegheny General | Pittsburgh PA, 15212 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-7A-Neurovascular-Telemetry--Allegheny-General_J290744-1?utm_source=zapply) |
 | **Highmark Health** | Graduate Nurse Emergency, Allegheny General | Pittsburgh PA, 15212 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Graduate-Nurse-Emergency--Allegheny-General_J290630?utm_source=zapply) |
 | **Highmark Health** | RN - ICU (36 hours, Rotational) Canonsburg | Canonsburg PA, 15317 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/RN---ICU--36-hours--Rotational--Canonsburg_J292858?utm_source=zapply) |
@@ -207,7 +207,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Acute Care Pediatric Physical Therapist | Indianapolis, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45032EXTERNALENUS/Acute-Care-Pediatric-Physical-Therapist?utm_source=zapply) |
+| **Ascension** | Acute Care Pediatric Physical Therapist | Indianapolis, IN | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45032EXTERNALENUS/Acute-Care-Pediatric-Physical-Therapist?utm_source=zapply) |
 | **Ascension** | Physical Therapist | Nashville, TN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS24728EXTERNALENUS/Physical-Therapist?utm_source=zapply) |
 | **Ascension** | Behavioral Health Counselor | Hoffman Estates, IL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1317165EXTERNALENUS/Behavioral-Health-Counselor?utm_source=zapply) |
 | **Hilton** | Massage Therapist (Part-Time) - Waldorf Astoria Chicago | Chicago, IL, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236641?utm_source=zapply) |
@@ -263,9 +263,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Orthopedic Trauma Surgeon | Panama City, FL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39298EXTERNALENUS/Orthopedic-Trauma-Surgeon?utm_source=zapply) |
-| **Ascension** | Cardiovascular Surgeon | Appleton, WI | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455437EXTERNALENUS/Cardiovascular-Surgeon?utm_source=zapply) |
-| **Ascension** | Certified Medical Assistant Cardiology | Franklin, TN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31345EXTERNALENUS/Certified-Medical-Assistant-Cardiology?utm_source=zapply) |
+| **Ascension** | Orthopedic Trauma Surgeon | Panama City, FL | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39298EXTERNALENUS/Orthopedic-Trauma-Surgeon?utm_source=zapply) |
+| **Ascension** | Cardiovascular Surgeon | Appleton, WI | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455437EXTERNALENUS/Cardiovascular-Surgeon?utm_source=zapply) |
+| **Ascension** | Certified Medical Assistant Cardiology | Franklin, TN | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31345EXTERNALENUS/Certified-Medical-Assistant-Cardiology?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
 | **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
