@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Patient Care Technician CVTU/CVICU | Indianapolis, IN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38688EXTERNALENUS/Patient-Care-Technician-CVTU-CVICU?utm_source=zapply) |
-| **Ascension** | Patient Care Technician | Jenks, OK | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22295EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
-| **Ascension** | Registered Nurse Resident | Indianapolis, IN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10039EXTERNALENUS/Registered-Nurse-Resident?utm_source=zapply) |
+| **Ascension** | Patient Care Technician CVTU/CVICU | Indianapolis, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38688EXTERNALENUS/Patient-Care-Technician-CVTU-CVICU?utm_source=zapply) |
+| **Ascension** | Patient Care Technician | Jenks, OK | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22295EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
+| **Ascension** | Registered Nurse Resident | Indianapolis, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10039EXTERNALENUS/Registered-Nurse-Resident?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
 | **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
 | **LabCorp** | Medical Technologist - Casual/PRN | Fairhope AL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Fairhope-AL/Medical-Technologist---Casual-PRN_2625414?utm_source=zapply) |
@@ -262,9 +262,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | PHY OBGYN General | Chicago, IL | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS46489EXTERNALENUS/PHY-OBGYN-General?utm_source=zapply) |
-| **Ascension** | Otolaryngologist | Bartlesville, OK | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455741EXTERNALENUS/Otolaryngologist?utm_source=zapply) |
-| **Ascension** | General Cardiologist | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS37495EXTERNALENUS/General-Cardiologist?utm_source=zapply) |
+| **Ascension** | PHY OBGYN General | Chicago, IL | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS46489EXTERNALENUS/PHY-OBGYN-General?utm_source=zapply) |
+| **Ascension** | Otolaryngologist | Bartlesville, OK | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026455741EXTERNALENUS/Otolaryngologist?utm_source=zapply) |
+| **Ascension** | General Cardiologist | Austin, TX | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS37495EXTERNALENUS/General-Cardiologist?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) MS LOUISVILLE 00183 WM SUPER | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-MS-LOUISVILLE-00183-WM-SUPERCENTER/Pharmacy-Manager_R-2744915?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
 | **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
