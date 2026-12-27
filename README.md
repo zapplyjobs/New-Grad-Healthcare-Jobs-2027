@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Registered Nurse - RN - Dialysis | Waianae, HI | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Waianae-HI/Registered-Nurse---RN---Dialysis_R0276398?utm_source=zapply) |
-| **Fresenius Medical Care** | Outpatient Registered Nurse - RN | St Johns, MI, USA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI-USA/Outpatient-Registered-Nurse---RN_R0282161-1?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | St Johns, MI | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI/Patient-Care-Technician---PCT_R0281511?utm_source=zapply) |
+| **Fresenius Medical Care** | Registered Nurse - RN - Dialysis | Waianae, HI | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Waianae-HI/Registered-Nurse---RN---Dialysis_R0276398?utm_source=zapply) |
+| **Fresenius Medical Care** | Outpatient Registered Nurse - RN | St Johns, MI, USA | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI-USA/Outpatient-Registered-Nurse---RN_R0282161-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | St Johns, MI | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI/Patient-Care-Technician---PCT_R0281511?utm_source=zapply) |
 | **Ascension** | Registered Nurse OB | Murfreesboro, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS29522EXTERNALENUS/Registered-Nurse-OB?utm_source=zapply) |
 | **Ascension** | Registered Nurse Neuro Stepdown | Tulsa, OK | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS1283379EXTERNALENUS/Registered-Nurse-Neuro-Stepdown?utm_source=zapply) |
 | **Ascension** | Registered Nurse Cardiac Stepdown | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45264EXTERNALENUS/Registered-Nurse-Cardiac-Stepdown?utm_source=zapply) |
@@ -125,8 +125,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
-| **LabCorp** | Lab Assistant | Syracuse NY | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
+| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
+| **LabCorp** | Lab Assistant | Syracuse NY | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
 | **LabCorp** | Hospital Lab Assistant | Tulsa OK | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Hospital-Lab-Assistant_2645327?utm_source=zapply) |
@@ -270,10 +270,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
-| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2640017?utm_source=zapply) |
-| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2642204?utm_source=zapply) |
-| **LabCorp** | Laboratory Specimen Processor | Shelton CT | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Laboratory-Specimen-Processor_2633023?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2640017?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2642204?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Shelton CT | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Laboratory-Specimen-Processor_2633023?utm_source=zapply) |
 | **Walmart** | (USA) Pharmacy Manager-Ca | (USA) CA OROVILLE 01575 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-OROVILLE-01575-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Manager-Ca_R-2727894-1?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
 | **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
