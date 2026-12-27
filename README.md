@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-4259-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3031-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
-  <img src="https://img.shields.io/badge/Companies-88-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-4232-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-3007-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Companies-89-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -86,7 +86,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Abbott** | Registered Nurse - Patient Educator (PRN) Immediate Openings - Douglassville, PA | United States - Pennsylvania -... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Pennsylvania---Reading/Registered-Nurse---Patient-Educator--PRN--Immediate-Openings---Douglassville--PA_31170595?utm_source=zapply) |
 | **Abbott** | Registered Nurse - Patient Educator (PRN) Immediate Openings - Pueblo, CO | United States - Colorado - Pueblo | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Colorado---Pueblo/Registered-Nurse---Patient-Educator--PRN--Immediate-Openings---Pueblo--CO_31170583?utm_source=zapply) |
 | **Abbott** | Registered Nurse - Patient Educator (PRN) Immediate Openings - Bronx, NY; Medford, NY; Brooklyn, NY | United States - New York - Brooklyn | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---New-York---Brooklyn/Registered-Nurse---Patient-Educator--PRN--Immediate-Openings---Medford--NY_31157014?utm_source=zapply) |
-| **LabCorp** | Hospital Patient Care Technician | Boston MA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Boston-MA/Hospital-Patient-Care-Technician_2638524?utm_source=zapply) |
+| **LabCorp** | Specimen Accessioner PRN | Chesapeake VA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Chesapeake-VA/Specimen-Accessioner-PRN_2644677?utm_source=zapply) |
 | **Atlantic Health System** | Registered Nurse, Full Time, Days - AMG Internal Med - Morristown | Morristown, NJ, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33761?utm_source=zapply) |
 | **Oscar Health** | Bilingual Registered Nurse - Oscar Virtual Care | Remote (Texas) | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://oscarhealth.com/careers/jobs?gh_jid=8471265&utm_source=zapply) |
 | **CVS Health** | Call Center Triage Registered Nurse | TX - Work from home | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Work-from-home/Call-Center-Triage-Registered-Nurse_R1138680?utm_source=zapply) |
@@ -123,17 +123,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
-| **LabCorp** | Lab Assistant - Chemistry | Raritan NJ | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Chemistry_2641813?utm_source=zapply) |
-| **LabCorp** | Lab Assistant | Syracuse NY | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
+| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
+| **LabCorp** | Lab Assistant - Chemistry | Raritan NJ | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Chemistry_2641813?utm_source=zapply) |
+| **LabCorp** | Lab Assistant | Syracuse NY | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
 | **Eurofins** | Scientist I - LC/MS- Environment Testing | South Bend, IN | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168847034?utm_source=zapply) |
 | **Guidehouse** | Clinical Research Protocol Navigator | MD, Bethesda | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Clinical-Research-Protocol-Navigator_47781?utm_source=zapply) |
 | **Wash U** | Postdoctoral Research Associate - Physics | Washington University Danforth | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Postdoctoral-Research-Associate---Physics_JR99411?utm_source=zapply) |
-| **GlobalFoundries** | Reliability Engineering Lab Technician, Associates Degree (2027 New College Graduate) | USA - New York - Malta | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Reliability-Engineering-Lab-Technician--Associates-Degree--2027-New-College-Graduate-_JR-2604396?utm_source=zapply) |
 | **Eurofins** | Laboratory Technician I | Battle Creek, MI | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168629889?utm_source=zapply) |
 | **Boston Scientific** | Medical Science Liaison - Hepatic Artery Infusion (HAI) | Maple Grove US-MN, United... | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814099097?utm_source=zapply) |
+| **GlobalFoundries** | Reliability Engineering Lab Technician, Associates Degree (2027 New College Graduate) | USA - New York - Malta | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Reliability-Engineering-Lab-Technician--Associates-Degree--2027-New-College-Graduate-_JR-2604396?utm_source=zapply) |
 | **Pfizer** | Associate Scientist, QC | United States - Missouri - St.... | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Missouri---St-Louis---Chesterfield/Associate-Scientist--QC_4969530-1?utm_source=zapply) |
 | **Pfizer** | Associate Scientist, Biofunctional Assays | United States - New York -... | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist--Biofunctional-Assays_4969253-2?utm_source=zapply) |
 | **TTM Technologies** | Wet Lab Technician - 2nd Shift - 90 Day Increase Eligible | Stafford, CT | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Stafford-CT/Wet-Lab-Technician---2nd-Shift---90-Day-Increase-Eligible_R19799?utm_source=zapply) |
@@ -266,10 +266,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2640017?utm_source=zapply) |
-| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2642204?utm_source=zapply) |
-| **LabCorp** | Laboratory Specimen Processor | Shelton CT | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Laboratory-Specimen-Processor_2633023?utm_source=zapply) |
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2640017?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Raritan NJ | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Laboratory-Specimen-Processor_2642204?utm_source=zapply) |
+| **LabCorp** | Laboratory Specimen Processor | Shelton CT | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Shelton-CT/Laboratory-Specimen-Processor_2633023?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
 | **Walmart** | (USA) Pharmacy Manager-Ca | (USA) CA OROVILLE 01575 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-OROVILLE-01575-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Manager-Ca_R-2727894-1?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
 | **Walmart** | (USA) Licensed Vision Center Manager - Dual | (USA) OH SOUTH EUCLID 02362 WM... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-OH-SOUTH-EUCLID-02362-WM-SUPERCENTER/XMLNAME--USA--Licensed-Vision-Center-Manager---Dual_R-2685272?utm_source=zapply) |
@@ -360,12 +360,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **VSP Vision** | Licensed Optician/Optical Administrator | New York, NY | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/New-York-NY/Licensed-Optician-Optical-Administrator_R-10320?utm_source=zapply) |
 | **Abbott** | Clinical Associate | United States Maine Portland | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Maine---Portland/Clinical-Associate_31168272-1?utm_source=zapply) |
 | **Lockheed Martin** | Firefighter EMT | Stratford, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
+| **Oracle** | Pharmacy Executive | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354420?utm_source=zapply) |
 | **WSP** | Project Manager - Industrial Hygiene | Chicago, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26657?utm_source=zapply) |
-| **University of Texas at Austin** | Athletic Trainer Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Athletic-Trainer-Assistant_R_00050509?utm_source=zapply) |
 | **Delta Dental** | Dental Auditor | Okemos, MI | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Dental-Auditor_JR101567?utm_source=zapply) |
+| **University of Texas at Austin** | Athletic Trainer Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Athletic-Trainer-Assistant_R_00050509?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2023679?utm_source=zapply) |
 | **Intuitive** | da Vinci Specialist - Baltimore MD | Baltimore, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000167423359?utm_source=zapply) |
-| **Baxter International** | Quality Lab Analyst I (M-F, 10am-7pm) | Marion, North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Marion-North-Carolina/Quality-Lab-Analyst-I_JR-212547-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -452,7 +452,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 4259 current opportunities from 88 companies**
+**🎯 4232 current opportunities from 89 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
