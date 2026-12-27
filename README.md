@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278182?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0268575?utm_source=zapply) |
 | **Ascension** | Patient Care Technician CVTU/CVICU | Indianapolis, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS38688EXTERNALENUS/Patient-Care-Technician-CVTU-CVICU?utm_source=zapply) |
 | **Ascension** | Patient Care Technician | Jenks, OK | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS22295EXTERNALENUS/Patient-Care-Technician?utm_source=zapply) |
 | **Ascension** | Registered Nurse Resident | Indianapolis, IN | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS10039EXTERNALENUS/Registered-Nurse-Resident?utm_source=zapply) |
