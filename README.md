@@ -123,8 +123,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
-| **LabCorp** | Lab Assistant | Syracuse NY | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
+| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
+| **LabCorp** | Lab Assistant | Syracuse NY | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **LabCorp** | Hospital Lab Assistant | Tulsa OK | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Hospital-Lab-Assistant_2645327?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
@@ -263,11 +263,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Medical Scribe | IL - Park Ridge | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Park-Ridge/Medical-Scribe_R1134140?utm_source=zapply) |
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
-| **LabCorp** | Phlebotomist Mettowee IOP | West Pawlet VT | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/West-Pawlet-VT/Phlebotomist-Mettowee-IOP_2644354?utm_source=zapply) |
-| **LabCorp** | Phlebotomist Float | Florence SC | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Florence-SC/PST-Specialist_2643357?utm_source=zapply) |
-| **LabCorp** | Phlebotomist | Cary NC | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Cary-NC/Phlebotomist_2645384?utm_source=zapply) |
+| **CVS Health** | Medical Scribe | IL - Park Ridge | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Park-Ridge/Medical-Scribe_R1134140?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **LabCorp** | Phlebotomist Mettowee IOP | West Pawlet VT | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/West-Pawlet-VT/Phlebotomist-Mettowee-IOP_2644354?utm_source=zapply) |
+| **LabCorp** | Phlebotomist Float | Florence SC | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Florence-SC/PST-Specialist_2643357?utm_source=zapply) |
+| **LabCorp** | Phlebotomist | Cary NC | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Cary-NC/Phlebotomist_2645384?utm_source=zapply) |
 | **Ascension** | Medical Assistant | Orange Park, FL | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS16788EXTERNALENUS/Medical-Assistant?utm_source=zapply) |
 | **Ascension** | Athletic Trainer | Wichita, KS | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS17676EXTERNALENUS/Athletic-Trainer?utm_source=zapply) |
 | **Ascension** | OB/GYN Hospitalist | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025428260EXTERNALENUS/OB-GYN-Hospitalist?utm_source=zapply) |
