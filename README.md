@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-4186-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2941-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
-  <img src="https://img.shields.io/badge/Companies-88-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-4184-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2939-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Companies-87-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Registered Nurse - RN - Dialysis | Waianae, HI | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Waianae-HI/Registered-Nurse---RN---Dialysis_R0276398?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | St Johns, MI | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI/Patient-Care-Technician---PCT_R0281511?utm_source=zapply) |
+| **Fresenius Medical Care** | Registered Nurse - RN - Dialysis | Waianae, HI | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Waianae-HI/Registered-Nurse---RN---Dialysis_R0276398?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | St Johns, MI | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/St-Johns-MI/Patient-Care-Technician---PCT_R0281511?utm_source=zapply) |
 | **Ascension** | Registered Nurse Med Surg | Nashville, TN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS35538EXTERNALENUS/Registered-Nurse-Med-Surg?utm_source=zapply) |
 | **Ascension** | Registered Nurse Clinic | Indianapolis, IN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS17469EXTERNALENUS/Registered-Nurse-Clinic?utm_source=zapply) |
 | **Ascension** | Registered Nurse PACU | Nashville, TN | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS45199EXTERNALENUS/Registered-Nurse-PACU?utm_source=zapply) |
@@ -123,8 +123,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
-| **LabCorp** | Lab Assistant | Syracuse NY | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
+| **LabCorp** | Lab Assistant - Microbiology | Raritan NJ | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant---Microbiology_2637687?utm_source=zapply) |
+| **LabCorp** | Lab Assistant | Syracuse NY | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Syracuse-NY/Lab-Assistant_2635309?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **LabCorp** | Hospital Lab Assistant | Tulsa OK | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Hospital-Lab-Assistant_2645327?utm_source=zapply) |
 | **SharkNinja** | Lab Technician, PI Lab (Medical Devices) | Needham, MA, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4738643006?utm_source=zapply) |
@@ -263,11 +263,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Medical Scribe | IL - Park Ridge | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Park-Ridge/Medical-Scribe_R1134140?utm_source=zapply) |
-| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
-| **LabCorp** | Phlebotomist Mettowee IOP | West Pawlet VT | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/West-Pawlet-VT/Phlebotomist-Mettowee-IOP_2644354?utm_source=zapply) |
-| **LabCorp** | Phlebotomist Float | Florence SC | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Florence-SC/PST-Specialist_2643357?utm_source=zapply) |
-| **LabCorp** | Phlebotomist | Cary NC | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Cary-NC/Phlebotomist_2645384?utm_source=zapply) |
+| **CVS Health** | Medical Scribe | IL - Park Ridge | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Park-Ridge/Medical-Scribe_R1134140?utm_source=zapply) |
+| **CVS Health** | Utilization Management  Nurse Consultant | OH - Work from hom | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/Utilization-Management--Nurse-Consultant_R1120992?utm_source=zapply) |
+| **LabCorp** | Phlebotomist Mettowee IOP | West Pawlet VT | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/West-Pawlet-VT/Phlebotomist-Mettowee-IOP_2644354?utm_source=zapply) |
+| **LabCorp** | Phlebotomist Float | Florence SC | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Florence-SC/PST-Specialist_2643357?utm_source=zapply) |
+| **LabCorp** | Phlebotomist | Cary NC | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Cary-NC/Phlebotomist_2645384?utm_source=zapply) |
 | **Ascension** | Medical Assistant | Orange Park, FL | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS16788EXTERNALENUS/Medical-Assistant?utm_source=zapply) |
 | **Ascension** | Athletic Trainer | Wichita, KS | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS17676EXTERNALENUS/Athletic-Trainer?utm_source=zapply) |
 | **Ascension** | OB/GYN Hospitalist | Austin, TX | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025428260EXTERNALENUS/OB-GYN-Hospitalist?utm_source=zapply) |
@@ -287,13 +287,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fresenius Medical Care** | Master Social Worker - MSW | Milwaukee, WI | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Milwaukee-WI/Master-Social-Worker---MSW_R0271321?utm_source=zapply) |
 | **Johnson & Johnson** | Clinical Account Specialist (New City, NY) – Johnson & Johnson MedTech, Neurovascular | New City, New York, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/New-City-New-York-United-States/Clinical-Account-Specialist--New-City--NY----Johnson---Johnson-MedTech--Neurovascular_R-117619-2?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Comparative Medicine Manager | 5005 - Vertex US - San Diego | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/5005---Vertex-US---San-Diego/Comparative-Medicine-Manager_REQ-30042?utm_source=zapply) |
+| **ICF** | Field Ecologist or Biologist – Part-time (hourly) | Missouri Field | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Missouri-Field-Office-MO66/Field-Ecologist-or-Biologist---Part-time--hourly-_R2603859?utm_source=zapply) |
 | **Wash U** | Patient Care Associate (Trainee) - Orthopedic Surgery | Chesterfield, MO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Chesterfield-MO/Patient-Care-Associate--Trainee----Orthopedic-Surgery_JR99435?utm_source=zapply) |
 | **Wash U** | Laboratory Animal Technician I - Comparative Medicine | Washington University Medical | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Laboratory-Animal-Technician-I---Comparative-Medicine_JR99421?utm_source=zapply) |
 | **Tempus AI** | Clinical Account Associate, Portland–Salem, OR | Remote - Oregon | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Oregon/Clinical-Account-Associate--Washington-State-and-Alaska_JR202601343?utm_source=zapply) |
 | **Tempus AI** | Clinical Account Associate, San Diego, CA | Remote - California | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---California/Clinical-Account-Associate--San-Diego---LA-East_JR202601344?utm_source=zapply) |
 | **Tempus AI** | Clinical Account Associate, Los Angeles, CA | Remote - California | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---California/Clinical-Account-Associate--Oakland-East-Bay--CA_JR202601345?utm_source=zapply) |
 | **Boys Town** | Clinic Laboratory Assistant | Omaha, NE | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Clinic-Laboratory-Assistant_REQ-2026-9948-1?utm_source=zapply) |
-| **ICF** | Field Ecologist or Biologist – Part-time (hourly) | Missouri Field | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Missouri-Field-Office-MO66/Field-Ecologist-or-Biologist---Part-time--hourly-_R2603859?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee – AI-Driven Autonomous Thin-Film Synthesis with In Situ Synchrotron... | Lemont, IL USA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---AI-Driven-Autonomous-Thin-Film-Synthesis-with-In-Situ-Synchrotron-X-rays--NST-_423926-1?utm_source=zapply) |
 | **Cardinal Health** | Pharmacy Technician | Albany, NY | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/NY-Albany-Nucl-Pharm-34/Pharmacy-Technician_20193155-1?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Metrologist - Stability Storage | Middleton, Wisconsin, USA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Middleton-Wisconsin-USA/Metrologist---Stability-Storage_R-01366045?utm_source=zapply) |
@@ -356,13 +356,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Texas at Austin** | Medical Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Medical-Assistant_R_00047564?utm_source=zapply) |
 | **Wellmark, Inc.** | Imaging Specialist | Des Moines, IA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000167744839?utm_source=zapply) |
 | **Abbott** | Clinical Associate | United States Maine Portland | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Maine---Portland/Clinical-Associate_31168272-1?utm_source=zapply) |
-| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
 | **Delta Dental** | Dental Auditor | Okemos, MI | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Dental-Auditor_JR101567?utm_source=zapply) |
+| **Lockheed Martin** | Firefighter EMT | Stratford, CT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478284051?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2023679?utm_source=zapply) |
-| **Oracle** | Pharmacy Executive | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354420?utm_source=zapply) |
 | **WSP** | Project Manager - Industrial Hygiene | Chicago, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26657?utm_source=zapply) |
 | **University of Texas at Austin** | Athletic Trainer Assistant | AUSTIN, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Athletic-Trainer-Assistant_R_00050509?utm_source=zapply) |
 | **Intuitive** | da Vinci Specialist - Baltimore MD | Baltimore, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000167423359?utm_source=zapply) |
+| **Globus Medical** | Entry level Associate Neurophysiologist (Huntington, WV) | West Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/West-Virginia/Entry-level-Associate-Neurophysiologist--Huntington--WV-_JR108372-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -449,7 +449,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 4186 current opportunities from 88 companies**
+**🎯 4184 current opportunities from 87 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
