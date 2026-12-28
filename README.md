@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | RN Level 1 Year 2 WA | Stirling, WA | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/RN-Level-1-Year-2-WA_R0282251?utm_source=zapply) |
-| **Fresenius Medical Care** | RN Level 1 Year 8 WA | Stirling, WA | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/RN-Level-1-Year-8-WA_R0282507?utm_source=zapply) |
+| **Fresenius Medical Care** | RN Level 1 Year 2 WA | Stirling, WA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/RN-Level-1-Year-2-WA_R0282251?utm_source=zapply) |
+| **Fresenius Medical Care** | RN Level 1 Year 8 WA | Stirling, WA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/RN-Level-1-Year-8-WA_R0282507?utm_source=zapply) |
 | **Ascension** | Registered Nurse Circulator Obstetrics | Nashville, TN | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS44946EXTERNALENUS/Registered-Nurse-Circulator-Obstetrics?utm_source=zapply) |
 | **Ascension** | Registered Nurse ICU | Kyle, TX | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS25724EXTERNALENUS/Registered-Nurse-ICU?utm_source=zapply) |
 | **Ascension** | Patient Care Technician Cardiac | Nashville, TN | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS25423EXTERNALENUS/Patient-Care-Technician-Cardiac?utm_source=zapply) |
@@ -261,10 +261,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Service Reprepresentive | Englewood CO | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Englewood-CO/Service-Reprepresentive_2639300?utm_source=zapply) |
-| **LabCorp** | PST Floater | San Antonio TX | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/San-Antonio-TX/PST-Floater_2639876?utm_source=zapply) |
-| **Fresenius Medical Care** | Enrolled Nurse | Stirling, WA | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/Enrolled-Nurse_R0282092?utm_source=zapply) |
-| **Thermo Fisher Scientific** | Walk-In Interview Day: Mon, Jan 4th (10am-2pm) | Covington, Kentucky - USA | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covington-Kentucky---USA/Walk-In-Interview-Day--Mon--Nov-21st--10am-2pm-_R-01376545?utm_source=zapply) |
+| **LabCorp** | Service Reprepresentive | Englewood CO | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Englewood-CO/Service-Reprepresentive_2639300?utm_source=zapply) |
+| **LabCorp** | PST Floater | San Antonio TX | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/San-Antonio-TX/PST-Floater_2639876?utm_source=zapply) |
+| **Fresenius Medical Care** | Enrolled Nurse | Stirling, WA | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/Enrolled-Nurse_R0282092?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Walk-In Interview Day: Mon, Jan 4th (10am-2pm) | Covington, Kentucky - USA | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covington-Kentucky---USA/Walk-In-Interview-Day--Mon--Nov-21st--10am-2pm-_R-01376545?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
 | **Walmart** | (USA) Pharmacy Tech Certified Sam's | (USA) TX HOUSTON 08281 SAM'S CLUB | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HOUSTON-08281-SAMS-CLUB/XMLNAME--USA--Pharmacy-Tech-Certified-Sam-s_R-2747601?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) AR LITTLE ROCK 05706 WM SUPER | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-LITTLE-ROCK-05706-WM-SUPERCENTER/Pharmacy-Manager_R-2687191?utm_source=zapply) |
