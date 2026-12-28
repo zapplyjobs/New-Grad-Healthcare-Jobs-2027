@@ -258,7 +258,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Thermo Fisher Scientific** | Walk-In Interview Day: Mon, Jan 4th (10am-2pm) | Covington, Kentucky - USA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covington-Kentucky---USA/Walk-In-Interview-Day--Mon--Nov-21st--10am-2pm-_R-01376545?utm_source=zapply) |
+| **Thermo Fisher Scientific** | Walk-In Interview Day: Mon, Jan 4th (10am-2pm) | Covington, Kentucky - USA | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Covington-Kentucky---USA/Walk-In-Interview-Day--Mon--Nov-21st--10am-2pm-_R-01376545?utm_source=zapply) |
 | **University of Texas at Austin** | Medical Assistant, Gynecology, University Health Services | UT MAIN | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Medical-Assistant--Gynecology--University-Health-Services_R_00049282?utm_source=zapply) |
 | **Fresenius Medical Care** | Enrolled Nurse | Stirling, WA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Stirling-WA/Enrolled-Nurse_R0282092?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
