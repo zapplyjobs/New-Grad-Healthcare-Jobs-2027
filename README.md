@@ -16,7 +16,7 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3868-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3867-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
   <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2727-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
   <img src="https://img.shields.io/badge/Companies-84-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Chicago, IL | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Chicago-IL/Patient-Care-Technician---PCT_R0278609?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Lansing, MI | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lansing-MI/Patient-Care-Technician---PCT_R0279913?utm_source=zapply) |
-| **Fresenius Medical Care** | Patient Care Technician - PCT | Las Vegas, NV | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Las-Vegas-NV/Patient-Care-Technician---PCT_R0279186?utm_source=zapply) |
-| **CVS Health** | Telehealth Registered Nurse | Work At Home Arizona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Arizona/Telehealth-Registered-Nurse_R1110099-1?utm_source=zapply) |
-| **CVS Health** | Telehealth Registered Nurse | TX - Work from home | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Work-from-home/Telehealth-Registered-Nurse_R1110104-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Lansing, MI | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lansing-MI/Patient-Care-Technician---PCT_R0279913?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Las Vegas, NV | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Las-Vegas-NV/Patient-Care-Technician---PCT_R0279186?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician- PCT | Hermitage, PA | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hermitage-PA/Patient-Care-Technician--PCT_R0278343-1?utm_source=zapply) |
+| **CVS Health** | Telehealth Registered Nurse | Work At Home Arizona | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Arizona/Telehealth-Registered-Nurse_R1110099-1?utm_source=zapply) |
+| **CVS Health** | Telehealth Registered Nurse | TX - Work from home | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Work-from-home/Telehealth-Registered-Nurse_R1110104-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse - B Shift - Shelbyville, TN | Shelbyville Plant -... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Shelbyville-Plant---Shelbyville-Tennessee/Registered-Nurse---B-Shift---Shelbyville--TN_R0495301-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Seguin-Plant---Seguin-Texas/Registered-Nurse--RN----2nd-Shift---Seguin--TX_R0502495-2?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse - 2nd Shift - Sedalia, MO | Sedalia Plant - Sedalia, Missouri | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Sedalia-Plant---Sedalia-Missouri/Registered-Nurse---2nd-Shift---Sedalia--MO_R0497456-1?utm_source=zapply) |
@@ -122,12 +122,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Zoetis** | Laboratory Technician - Virus Operations 1st Shift | Lincoln | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Virus-Operations-1st-Shift_JR00022292-1?utm_source=zapply) |
-| **Zoetis** | Manufacturing Laboratory Technician - mAbs Swing Shift 10:30am - 7:00pm 8 hours (M-F and... | Lincoln | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Manufacturing-Laboratory-Technician---mAbs-Swing-Shift-10-30am---7-00pm-8-hours--M-F-and-rotating-weekends-_JR00022293-1?utm_source=zapply) |
-| **Zoetis** | Manufacturing Laboratory Technician - mAbs 1st Shift | Lincoln | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Manufacturing-Laboratory-Technician---mAbs-1st-Shift_JR00022499?utm_source=zapply) |
-| **LabCorp** | Laboratory Assistant - Full Time- 2nd Shift-Chemistry | Tulsa OK | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Laboratory-Assistant---Full-Time--2nd-Shift-Chemistry_2639485?utm_source=zapply) |
-| **LabCorp** | Lab Assistant | Raritan NJ | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant_2640406?utm_source=zapply) |
-| **Conagra Brands** | Quality Lab Technician | Menomonie, Wisconsin | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Menomonie-Wisconsin/Quality-Lab-Technician_Req-041762?utm_source=zapply) |
+| **Zoetis** | Laboratory Technician - Virus Operations 1st Shift | Lincoln | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Laboratory-Technician---Virus-Operations-1st-Shift_JR00022292-1?utm_source=zapply) |
+| **Zoetis** | Manufacturing Laboratory Technician - mAbs Swing Shift 10:30am - 7:00pm 8 hours (M-F and... | Lincoln | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Manufacturing-Laboratory-Technician---mAbs-Swing-Shift-10-30am---7-00pm-8-hours--M-F-and-rotating-weekends-_JR00022293-1?utm_source=zapply) |
+| **Zoetis** | Manufacturing Laboratory Technician - mAbs 1st Shift | Lincoln | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Lincoln/Manufacturing-Laboratory-Technician---mAbs-1st-Shift_JR00022499?utm_source=zapply) |
+| **LabCorp** | Laboratory Assistant - Full Time- 2nd Shift-Chemistry | Tulsa OK | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Tulsa-OK/Laboratory-Assistant---Full-Time--2nd-Shift-Chemistry_2639485?utm_source=zapply) |
+| **LabCorp** | Lab Assistant | Raritan NJ | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Raritan-NJ/Lab-Assistant_2640406?utm_source=zapply) |
+| **Conagra Brands** | Quality Lab Technician | Menomonie, Wisconsin | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Menomonie-Wisconsin/Quality-Lab-Technician_Req-041762?utm_source=zapply) |
 | **Wash U** | Postdoctoral Research Associate - Developmental Biology | Washington University Medical | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Postdoctoral-Research-Associate---Developmental-Biology_JR98181?utm_source=zapply) |
 | **Pentair** | HVAC Refrigeration Lab Technician 1st shift | Manitowoc, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Manitowoc-WI/Refrigeration-Lab-Technician-1st-shift_R24166?utm_source=zapply) |
 | **Cardinal Health** | Lab Technician | Atlanta, GA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/GA-Atlanta-PET-Blackburn-Way/Lab-Technician_20193249?utm_source=zapply) |
@@ -243,16 +243,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Registered Dietitian | Carrollton, GA | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Carrollton-GA/Registered-Dietitian_R0256677?utm_source=zapply) |
-| **Zoetis** | Specialist Quality Operations | Kalamazoo - Kilgore Road | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Kilgore-Road/Specialist-Quality-Operations_JR00022480-1?utm_source=zapply) |
-| **LabCorp** | Clinical Laboratory Team Lead - Consumer Genomics | Burlington NC | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Clinical-Laboratory-Team-Lead---Consumer-Genomics_2633959?utm_source=zapply) |
-| **LabCorp** | Medical Courier | Albany NY | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Medical-Courier_2645515?utm_source=zapply) |
-| **LabCorp** | Phlebotomist | Scottsdale AZ | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Scottsdale-AZ/Phlebotomist_2643819?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | CA - Palm Desert | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Palm-Desert/Pharmacy-Technician_R1143929?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | FL - Oviedo | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Oviedo/Pharmacy-Technician_R1143986?utm_source=zapply) |
-| **CVS Health** | Pharmacy Technician | GA - Savannah | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/GA---Savannah/Pharmacy-Technician_R1143902?utm_source=zapply) |
-| **Cigna** | Pharmacy Technician Associate Representative- Accredo | Tempe, AZ | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Tempe-AZ/Pharmacy-Technician-Associate-Representative--Accredo_26013739-1?utm_source=zapply) |
-| **Fresenius Medical Care** | Clinic Administrative Assistant | Flint, MI, USA | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Flint-MI-USA/Clinic-Administrative-Assistant_R0281977?utm_source=zapply) |
+| **Fresenius Medical Care** | Registered Dietitian | Carrollton, GA | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Carrollton-GA/Registered-Dietitian_R0256677?utm_source=zapply) |
+| **Zoetis** | Specialist Quality Operations | Kalamazoo - Kilgore Road | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Kilgore-Road/Specialist-Quality-Operations_JR00022480-1?utm_source=zapply) |
+| **LabCorp** | Clinical Laboratory Team Lead - Consumer Genomics | Burlington NC | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Clinical-Laboratory-Team-Lead---Consumer-Genomics_2633959?utm_source=zapply) |
+| **LabCorp** | Medical Courier | Albany NY | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Medical-Courier_2645515?utm_source=zapply) |
+| **LabCorp** | Phlebotomist | Scottsdale AZ | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Scottsdale-AZ/Phlebotomist_2643819?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | CA - Palm Desert | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CA---Palm-Desert/Pharmacy-Technician_R1143929?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | FL - Oviedo | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Oviedo/Pharmacy-Technician_R1143986?utm_source=zapply) |
+| **CVS Health** | Pharmacy Technician | GA - Savannah | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/GA---Savannah/Pharmacy-Technician_R1143902?utm_source=zapply) |
+| **Cigna** | Pharmacy Technician Associate Representative- Accredo | Tempe, AZ | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Tempe-AZ/Pharmacy-Technician-Associate-Representative--Accredo_26013739-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Clinic Administrative Assistant | Flint, MI, USA | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Flint-MI-USA/Clinic-Administrative-Assistant_R0281977?utm_source=zapply) |
 | **Highmark Health** | Scheduler - Cardiovascular Institute - Allegheny Professional Building  - Full Time (Hybrid) | Pittsburgh PA, 15212, 490 East... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-490-East-North-Avenue/Scheduler---Cardiovascular-Institute---Allegheny-Professional-Building----Full-Time--Hybrid-_J294658?utm_source=zapply) |
 | **Highmark Health** | Medical Assistant - FPMA Primary Care - Bethel Park - Full Time | Bethel Park PA, 15102, 990... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Bethel-Park-PA-15102-990-Higbee-Drive/Medical-Assistant---FPMA-Primary-Care---Bethel-Park---Full-Time_J286013?utm_source=zapply) |
 | **Highmark Health** | Scheduler - Cardiovascular Institute - Allegheny General Hospital - Full Time (Hybrid) | Pittsburgh PA, 15212 | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Scheduler---Cardiovascular-Institute---Allegheny-General-Hospital---Full-Time--Hybrid-_J294653?utm_source=zapply) |
@@ -429,7 +429,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3868 current opportunities from 84 companies**
+**🎯 3867 current opportunities from 84 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
