@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3634-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2526-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3632-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2524-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
   <img src="https://img.shields.io/badge/Companies-78-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Philadelphia, PA | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Philadelphia-PA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0277944?utm_source=zapply) |
-| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Hamilton, NJ | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hamilton-NJ/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0275631-1?utm_source=zapply) |
-| **Fresenius Medical Care** | Clinical Coordinator - Charge Registered Nurse - Dialysis | Aiken, SC | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Aiken-SC/Clinical-Coordinator---Charge-Registered-Nurse---Dialysis_R0255433?utm_source=zapply) |
+| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Philadelphia, PA | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Philadelphia-PA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0277944?utm_source=zapply) |
+| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Hamilton, NJ | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hamilton-NJ/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0275631-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Clinical Coordinator - Charge Registered Nurse - Dialysis | Aiken, SC | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Aiken-SC/Clinical-Coordinator---Charge-Registered-Nurse---Dialysis_R0255433?utm_source=zapply) |
 | **LabCorp** | PRN Lab Assistant | Phoenix AZ | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Phoenix-AZ/PRN-Lab-Assistant_2700004?utm_source=zapply) |
 | **Highmark Health** | RN Outpatient - Primary Care/Family Med - Upper Saint Clair - FT | Pittsburgh PA, 15241 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15241-2600-Old-Washington-Rd/RN-Outpatient---Primary-Care-Family-Med---Upper-Saint-Clair---FT_J294745?utm_source=zapply) |
 | **Highmark Health** | Graduate Nurse, Multiple Opportunities - Canonsburg | Canonsburg PA, 15317 | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Canonsburg-PA-15317-100-Medical-Blvd/Graduate-Nurse--Multiple-Opportunities---Canonsburg_J294760?utm_source=zapply) |
@@ -230,14 +230,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CVS Health** | Medical Social Worker - LMSW | VA - Portsmouth | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Portsmouth/Medical-Social-Worker---LMSW_R1056612-1?utm_source=zapply) |
-| **CVS Health** | Pharmacy Resident - Managed Care TX | TX - Irving | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Irving/Pharmacy-Resident---Managed-Care-TX_R1052113?utm_source=zapply) |
-| **CVS Health** | Pharmacy Resident - Community ME | ME - Portland | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ME---Portland/Pharmacy-Resident---Community-ME_R1059860?utm_source=zapply) |
-| **Fresenius Medical Care** | Master Social Worker - MSW | Mount Pleasant, TX | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mount-Pleasant-TX/Master-Social-Worker---MSW_R0270810?utm_source=zapply) |
-| **Fresenius Medical Care** | Master Social Worker - MSW | Mineola, TX | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Master-Social-Worker_R0270809?utm_source=zapply) |
-| **Walmart** | (USA) Pharmacy Manager-Ca | (USA) CA OROVILLE 01575 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-CA-OROVILLE-01575-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Manager-Ca_R-2727894-1?utm_source=zapply) |
-| **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
-| **Walmart** | Pharmacy Tech Certified Sam's | (USA) TX HARLINGEN 06269 SAM'S CLUB | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HARLINGEN-06269-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2751102?utm_source=zapply) |
+| **CVS Health** | Medical Social Worker - LMSW | VA - Portsmouth | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Portsmouth/Medical-Social-Worker---LMSW_R1056612-1?utm_source=zapply) |
+| **CVS Health** | Pharmacy Resident - Managed Care TX | TX - Irving | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Irving/Pharmacy-Resident---Managed-Care-TX_R1052113?utm_source=zapply) |
+| **CVS Health** | Pharmacy Resident - Community ME | ME - Portland | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ME---Portland/Pharmacy-Resident---Community-ME_R1059860?utm_source=zapply) |
+| **Fresenius Medical Care** | Master Social Worker - MSW | Mount Pleasant, TX | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mount-Pleasant-TX/Master-Social-Worker---MSW_R0270810?utm_source=zapply) |
+| **Fresenius Medical Care** | Master Social Worker - MSW | Mineola, TX | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Master-Social-Worker_R0270809?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
+| **Walmart** | Pharmacy Tech Certified Sam's | (USA) TX HARLINGEN 06269 SAM'S CLUB | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HARLINGEN-06269-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2751102?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager - 74 | (USA) AR OSCEOLA 00074 WM SUPER | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-OSCEOLA-00074-WM-SUPERCENTER/Pharmacy-Manager---74_R-2750958?utm_source=zapply) |
 | **Thermo Fisher Scientific** | FSP-ACRA | Wilmington, North Carolina, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Wilmington-North-Carolina-USA/FSP-ACRA_R-01377043?utm_source=zapply) |
 | **Teledyne** | Optical Instrumentation Technician | Acton, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Acton-MA/Optical-Instrumentation-Technician_REQ38731?utm_source=zapply) |
 | **Highmark Health** | Medical Assistant - FPMA Primary Care - Bethel Park - Full Time | Bethel Park PA, 15102, 990... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Bethel-Park-PA-15102-990-Higbee-Drive/Medical-Assistant---FPMA-Primary-Care---Bethel-Park---Full-Time_J286013?utm_source=zapply) |
@@ -249,12 +249,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LabCorp** | Phlebotomist | Scottsdale AZ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Scottsdale-AZ/Phlebotomist_2643819?utm_source=zapply) |
 | **Elevance Health** | Medical Review Analyst I | 3 Locations | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Medical-Review-Analyst-I_JR215241?utm_source=zapply) |
 | **Fresenius Medical Care** | clinical Manager I | Mt Morris, MI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mt-Morris-MI/clinical-Manager-I_R0282940?utm_source=zapply) |
-| **Albertsons** | Pharmacy Technician | Niles, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808535?utm_source=zapply) |
-| **Albertsons** | Pharmacy Technician | Evanston, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808493?utm_source=zapply) |
-| **Albertsons** | Pharmacy Technician - Trainee | Lubbock, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808557?utm_source=zapply) |
 | **Ascension** | OB/GYN Physician | Indianapolis, IN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2025420528EXTERNALENUS/OB-GYN-Physician?utm_source=zapply) |
 | **Ascension** | Family Medicine Physician | Evansville, IN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS24912EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Ascension** | Medical Assistant OBGYN | Racine, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS33715EXTERNALENUS/Medical-Assistant-OBGYN?utm_source=zapply) |
+| **Albertsons** | Pharmacy Technician | Niles, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808535?utm_source=zapply) |
+| **Albertsons** | Pharmacy Technician | Evanston, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808493?utm_source=zapply) |
+| **Albertsons** | Pharmacy Technician - Trainee | Lubbock, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808557?utm_source=zapply) |
 | **Kroger** | PHARMACY/TECHNICIAN | Columbus, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/236708?utm_source=zapply) |
 | **Kroger** | Certified Pharmacy Technician | Las Vegas, NV, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267818?utm_source=zapply) |
 | **Kroger** | Pharmacy Technician | Columbus, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267831?utm_source=zapply) |
@@ -310,10 +310,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eurofins** | Lab Specimen Processor | Lenexa, KS | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168804725?utm_source=zapply) |
 | **LLNL** | Particle Beam Physics – Postdoctoral Researcher | Livermore, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017612226?utm_source=zapply) |
 | **Abbott** | Clinical Associate | United States - Oregon - Portland | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Oregon---Portland/Clinical-Associate_31150984-1?utm_source=zapply) |
+| **Revvity** | Clinical Laboratory Technologist I | Pittsburgh | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Pittsburgh/Clinical-Laboratory-Technologist-I_JR-046256?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee – Automated Nanocrystal Synthesis and In Situ Characterization (NST) | Lemont, IL USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Automated-Nanocrystal-Synthesis-and-In-Situ-Characterization--NST-_423920?utm_source=zapply) |
 | **Argonne National Laboratory** | Postdoctoral Appointee – NST Superconducting Qubits for Quantum Sensing | Lemont, IL USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postdoctoral-Appointee---NST-Superconducting-Qubits-for-Quantum-Sensing_423526?utm_source=zapply) |
 | **University System of New Hampshire** | Head Football Athletic Trainer | University of New Hampshire – Main | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Head-Football-Athletic-Trainer_JR10860-1?utm_source=zapply) |
-| **Revvity** | Clinical Laboratory Technologist I | Pittsburgh | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://revvity.wd103.myworkdayjobs.com/External/job/Pittsburgh/Clinical-Laboratory-Technologist-I_JR-046256?utm_source=zapply) |
 | **Cardinal Health** | Pharmacy Technician | Shreveport, LA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/LA-Shreveport/Pharmacy-Technician_20193129?utm_source=zapply) |
 | **CACI** | PC Imaging Technician | National Harbor MD US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/National-Harbor-MD-US/PC-Imaging-Technician_336414?utm_source=zapply) |
 | **UL Solutions** | Laboratory Assistant | Lowell, AR, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11829?utm_source=zapply) |
@@ -416,7 +416,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3634 current opportunities from 78 companies**
+**🎯 3632 current opportunities from 78 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
