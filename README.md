@@ -231,7 +231,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Entry Level Specimen Processor | Santa Fe NM | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Santa-Fe-NM/Entry-Level-Specimen-Processor_2644513?utm_source=zapply) |
+| **LabCorp** | Entry Level Specimen Processor | Santa Fe NM | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Santa-Fe-NM/Entry-Level-Specimen-Processor_2644513?utm_source=zapply) |
 | **CVS Health** | Medical Social Worker - LMSW | VA - Portsmouth | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Portsmouth/Medical-Social-Worker---LMSW_R1056612-1?utm_source=zapply) |
 | **CVS Health** | Pharmacy Resident - Managed Care TX | TX - Irving | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Irving/Pharmacy-Resident---Managed-Care-TX_R1052113?utm_source=zapply) |
 | **CVS Health** | Pharmacy Resident - Community ME | ME - Portland | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ME---Portland/Pharmacy-Resident---Community-ME_R1059860?utm_source=zapply) |
