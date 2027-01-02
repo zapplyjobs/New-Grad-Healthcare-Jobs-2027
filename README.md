@@ -231,7 +231,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **LabCorp** | Entry Level Specimen Processor | Santa Fe NM | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Santa-Fe-NM/Entry-Level-Specimen-Processor_2644513?utm_source=zapply) |
+| **LabCorp** | Entry Level Specimen Processor | Santa Fe NM | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Santa-Fe-NM/Entry-Level-Specimen-Processor_2644513?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
 | **Walmart** | Pharmacy Tech Certified Sam's | (USA) TX HARLINGEN 06269 SAM'S CLUB | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HARLINGEN-06269-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2751102?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager - 74 | (USA) AR OSCEOLA 00074 WM SUPER | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-OSCEOLA-00074-WM-SUPERCENTER/Pharmacy-Manager---74_R-2750958?utm_source=zapply) |
