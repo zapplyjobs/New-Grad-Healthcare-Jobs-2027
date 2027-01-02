@@ -16,8 +16,8 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3668-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2562-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3666-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2560-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
   <img src="https://img.shields.io/badge/Companies-77-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -199,11 +199,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Hilton** | Massage Therapist (Part-Time) - Waldorf Astoria Chicago | Chicago, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236641?utm_source=zapply) |
 | **Guidehouse** | Hospital Admissions Representative - Full time Onsite | CA, Los Angeles | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---CA-Los-Angeles/Hospital-Admissions-Representative---Full-time-Onsite_43159?utm_source=zapply) |
 | **Abbott** | Clinical Specialist | United States - Iowa - Davenport | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Iowa---Davenport/Clinical-Specialist-II_31156881?utm_source=zapply) |
+| **Medtronic** | Associate Clinical Specialist | San Juan, Puerto Rico, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/San-Juan-Puerto-Rico-United-States-of-America/Associate-Clinical-Specialist_R82234-1?utm_source=zapply) |
 | **Globus Medical** | Associate Spine Specialist (Milwaukee, WI) | Wisconsin | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Wisconsin/Associate-Spine-Specialist--Milwaukee--WI-_JR108522?utm_source=zapply) |
 | **Globus Medical** | Associate Spine Specialist (Tulsa, OK) | Oklahoma | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Oklahoma/Associate-Spine-Specialist--Tulsa--OK-_JR108533?utm_source=zapply) |
 | **Eversource Energy** | Physical Therapist - Field Ergonomics & Mobility | Tilton, NH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Tilton-NH/Physical-Therapist---Field-Ergonomics---Mobility_R-032965?utm_source=zapply) |
 | **Northeastern University** | Customer Service Counselor, Student Financial Services | Boston, MA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Customer-Service-Counselor--Student-Financial-Services_R144055?utm_source=zapply) |
-| **Medtronic** | Associate Clinical Specialist | San Juan, Puerto Rico, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/San-Juan-Puerto-Rico-United-States-of-America/Associate-Clinical-Specialist_R82234-1?utm_source=zapply) |
 | **University of Miami** | Patient Access Representative | Miami, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100092865/Patient-Access-Representative?utm_source=zapply) |
 | **Leidos** | Military Family Life Counselor - FE Warren, WY | Cheyenne, WY | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Cheyenne-WY/Military-Family-Life-Counselor---FE-Warren--WY_R-00199777?utm_source=zapply) |
 | **Wash U** | Genetic Clinical Counselor I - Pediatrics Genetics | Washington University Medical | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Genetic-Clinical-Counselor-I---Pediatrics-Genetics_JR99373?utm_source=zapply) |
@@ -240,12 +240,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Fresenius Medical Care** | Master Social Worker - MSW | Mount Pleasant, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mount-Pleasant-TX/Master-Social-Worker---MSW_R0270810?utm_source=zapply) |
 | **Fresenius Medical Care** | Master Social Worker - MSW | Mineola, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Master-Social-Worker_R0270809?utm_source=zapply) |
 | **Fresenius Medical Care** | Student Dietitian Clinical Placement | Oxnard, CA, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Oxnard-CA-USA/Student-Dietitian-Clinical-Placement_R0282831?utm_source=zapply) |
-| **Ascension** | OB/GYN Physician | Murfreesboro, TN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39035EXTERNALENUS/OB-GYN-Physician?utm_source=zapply) |
-| **Ascension** | Speech Language Pathologist | Cedar Park, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS19366EXTERNALENUS/Speech-Language-Pathologist?utm_source=zapply) |
-| **Ascension** | Family Medicine Physician | Wichita, KS | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453860EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Albertsons** | Pharmacy Technician | Niles, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808535?utm_source=zapply) |
 | **Albertsons** | Pharmacy Technician | Evanston, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808493?utm_source=zapply) |
 | **Albertsons** | Pharmacy Technician - Trainee | Lubbock, TX, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808557?utm_source=zapply) |
+| **Ascension** | OB/GYN Physician | Murfreesboro, TN | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS39035EXTERNALENUS/OB-GYN-Physician?utm_source=zapply) |
+| **Ascension** | Speech Language Pathologist | Cedar Park, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS19366EXTERNALENUS/Speech-Language-Pathologist?utm_source=zapply) |
+| **Ascension** | Family Medicine Physician | Wichita, KS | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS2026453860EXTERNALENUS/Family-Medicine-Physician?utm_source=zapply) |
 | **Kroger** | PHARMACY/TECHNICIAN | Columbus, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/236708?utm_source=zapply) |
 | **Kroger** | Certified Pharmacy Technician | Las Vegas, NV, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267818?utm_source=zapply) |
 | **Kroger** | Pharmacy Technician | Columbus, OH, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267831?utm_source=zapply) |
@@ -273,7 +273,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Optician | Danbury, CT, US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336236-1?utm_source=zapply) |
 | **Eurofins** | Sample Accessioner (no experience needed) | Fairfield, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169253949?utm_source=zapply) |
 | **Eurofins** | Lab Accessioner | Fairfield, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169246209?utm_source=zapply) |
-| **Globus Medical** | Production Raw Material Coordinator | Audubon, PA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Production-Raw-Material-Coordinator_JR108416-1?utm_source=zapply) |
 | **Danaher** | Clinical Applications Specialist- Dallas | Dallas, Texas, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Dallas-Texas-United-States/Clinical-Applications-Specialist--Dallas_R1313928?utm_source=zapply) |
 | **Cardinal Health** | Nuclear Pharmacy Technician | Highland, IN | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/IN-Highland-Nucl-Pharm-16/Nuclear-Pharmacy-Technician_20193146?utm_source=zapply) |
 | **Boys Town** | Patient Access - Full Time | Omaha, NE | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Patient-Access---Full-Time_REQ-2026-10002-2?utm_source=zapply) |
@@ -285,10 +284,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MedVet** | Surgery Veterinary Doctor Coordinator | Worthington, Ohio | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/o9xgBfwh?utm_source=zapply) |
 | **AbbVie** | Clinical Account Executive, Oncology - San Antonio, TX | Austin, TX | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017637907?utm_source=zapply) |
 | **AbbVie** | Clinical Account Executive, Oncology - San Antonio, TX | San Antonio, TX | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017635877?utm_source=zapply) |
+| **Campbell Soup Company** | Occupational Health Nurse | USA - NC - Charlotte | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NC---Charlotte/EHS-Care-Specialist--Nurse-_Req-68385?utm_source=zapply) |
 | **NREL** | Postdoctoral Researcher – Protein Engineering for Critical Mineral Recovery | Golden, CO | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Protein-Engineering-for-Critical-Mineral-Recovery_R14736?utm_source=zapply) |
 | **NREL** | Postdoctoral Researcher - Process modeling and sustainability analysis for biorefining and... | Golden, CO | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Process-modeling-and-sustainability-analysis-for-biorefining-and-plastics-recycling_R14728?utm_source=zapply) |
-| **Globus Medical** | Associate Model Maker | Audubon, PA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Model-Maker_JR108502?utm_source=zapply) |
-| **Campbell Soup Company** | Occupational Health Nurse | USA - NC - Charlotte | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NC---Charlotte/EHS-Care-Specialist--Nurse-_Req-68385?utm_source=zapply) |
 | **University of Texas at Austin** | Medical Assistant, Gynecology, University Health Services | UT MAIN | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Medical-Assistant--Gynecology--University-Health-Services_R_00049282?utm_source=zapply) |
 | **Elevance Health** | Pharmacy Technician I – Data Entry - BioPlus Specialty Pharmacy | FL-LAKE MARY | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/Pharmacy-Technician-I---Data-Entry---BioPlus-Specialty-Pharmacy_JR216124-1?utm_source=zapply) |
 | **Tempus AI** | Clinical Account Associate, St. Louis South | Remote - Nevada | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Nevada/Clinical-Account-Associate--Las-Vegas_JR202601336?utm_source=zapply) |
@@ -330,6 +328,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **NVIDIA** | Postdoctoral Researcher, Quantum Simulation and AI Research - New College Grad 2027 | CA Santa Clara | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089?utm_source=zapply) |
 | **WSP** | Consultant, Biologist | Anchorage, AK, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101693?utm_source=zapply) |
 | **Danaher** | Clinical Applications Specialist- Dallas or Oklahoma City | Oklahoma City, Oklahoma | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.danaher.com/global/en/job/DANAGLOBALR1313928EXTERNALENGLOBAL/Clinical-Applications-Specialist-Dallas?utm_source=zapply) |
+| **University of Miami** | Medical Assistant 1 | Miami, Florida | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100098622/Medical-Assistant-1?utm_source=zapply) |
+| **Cencora** | Pharmacy Manager | Reading, Pennsylvania | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cencora.com/us/en/job/R2615398/Pharmacy-Manager?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -416,7 +416,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3668 current opportunities from 77 companies**
+**🎯 3666 current opportunities from 77 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
