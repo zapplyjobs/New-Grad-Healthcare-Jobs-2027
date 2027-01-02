@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse ED Float | Nashville, TN | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS34673EXTERNALENUS/Registered-Nurse-ED-Float?utm_source=zapply) |
+| **Ascension** | Registered Nurse ED Float | Nashville, TN | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS34673EXTERNALENUS/Registered-Nurse-ED-Float?utm_source=zapply) |
 | **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Philadelphia, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Philadelphia-PA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0277944?utm_source=zapply) |
 | **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Hamilton, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hamilton-NJ/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0275631-1?utm_source=zapply) |
 | **Fresenius Medical Care** | Clinical Coordinator - Charge Registered Nurse - Dialysis | Aiken, SC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Aiken-SC/Clinical-Coordinator---Charge-Registered-Nurse---Dialysis_R0255433?utm_source=zapply) |
