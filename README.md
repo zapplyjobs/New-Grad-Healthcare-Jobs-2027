@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Ascension** | Registered Nurse Diagnostic Cardiology | Nashville, TN | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40186EXTERNALENUS/Registered-Nurse-Diagnostic-Cardiology?utm_source=zapply) |
-| **Ascension** | Registered Nurse ED Float | Nashville, TN | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS34673EXTERNALENUS/Registered-Nurse-ED-Float?utm_source=zapply) |
+| **Ascension** | Registered Nurse Diagnostic Cardiology | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS40186EXTERNALENUS/Registered-Nurse-Diagnostic-Cardiology?utm_source=zapply) |
+| **Ascension** | Registered Nurse ED Float | Nashville, TN | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS34673EXTERNALENUS/Registered-Nurse-ED-Float?utm_source=zapply) |
 | **LabCorp** | PRN Lab Assistant | Phoenix AZ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Phoenix-AZ/PRN-Lab-Assistant_2700004?utm_source=zapply) |
 | **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Philadelphia, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Philadelphia-PA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0277944?utm_source=zapply) |
 | **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Hamilton, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hamilton-NJ/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0275631-1?utm_source=zapply) |
@@ -230,8 +230,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Walmart** | (USA) Optician, Licensed – Sam’s Club | Raleigh, NC | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Raleigh-NC/XMLNAME--USA--Optician--Licensed---Sam-s-Club_R-2751192?utm_source=zapply) |
-| **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
+| **Walmart** | (USA) Optician, Licensed – Sam’s Club | Raleigh, NC | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Raleigh-NC/XMLNAME--USA--Optician--Licensed---Sam-s-Club_R-2751192?utm_source=zapply) |
+| **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
 | **LabCorp** | Entry Level Specimen Processor | Santa Fe NM | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Santa-Fe-NM/Entry-Level-Specimen-Processor_2644513?utm_source=zapply) |
 | **Walmart** | Pharmacy Tech Certified Sam's | (USA) TX HARLINGEN 06269 SAM'S CLUB | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HARLINGEN-06269-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2751102?utm_source=zapply) |
 | **CVS Health** | Medical Social Worker - LMSW | VA - Portsmouth | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Portsmouth/Medical-Social-Worker---LMSW_R1056612-1?utm_source=zapply) |
