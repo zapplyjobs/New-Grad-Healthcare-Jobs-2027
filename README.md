@@ -16,9 +16,9 @@
 <p align="center">🚀 Healthcare and nursing jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3623-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
-  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2523-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
-  <img src="https://img.shields.io/badge/Companies-78-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Healthcare%20Jobs-3637-3FB950?style=flat&logo=briefcase" height="30" alt="Healthcare Jobs">
+  <img src="https://img.shields.io/badge/General%20Healthcare%20%26%20Clinical-2532-2F81F7?style=flat&logo=briefcase" height="30" alt="General Healthcare & Clinical">
+  <img src="https://img.shields.io/badge/Companies-79-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Philadelphia, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Philadelphia-PA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0277944?utm_source=zapply) |
-| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | Hamilton, NJ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Hamilton-NJ/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0275631-1?utm_source=zapply) |
-| **Fresenius Medical Care** | Clinical Coordinator - Charge Registered Nurse - Dialysis | Aiken, SC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Aiken-SC/Clinical-Coordinator---Charge-Registered-Nurse---Dialysis_R0255433?utm_source=zapply) |
+| **Fresenius Medical Care** | Dialysis Clinical Manager Registered Nurse - RN | McDonough, GA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/McDonough-GA/Dialysis-Clinical-Manager-Registered-Nurse---RN_R0281910?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT CCHT - Dialysis | HUMBLE, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/HUMBLE-TX/Patient-Care-Technician---PCT-CCHT---Dialysis_R0272464-1?utm_source=zapply) |
+| **Fresenius Medical Care** | Patient Care Technician - PCT | Mineola, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Patient-Care-Technician---PCT_R0272080?utm_source=zapply) |
 | **LabCorp** | PRN Lab Assistant | Phoenix AZ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Phoenix-AZ/PRN-Lab-Assistant_2700004?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse - B Shift - Shelbyville, TN | Shelbyville Plant -... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Shelbyville-Plant---Shelbyville-Tennessee/Registered-Nurse---B-Shift---Shelbyville--TN_R0495301-1?utm_source=zapply) |
 | **Tyson Foods** | Registered Nurse (RN) - 2nd Shift - Seguin, TX | Seguin Plant - Seguin, Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Seguin-Plant---Seguin-Texas/Registered-Nurse--RN----2nd-Shift---Seguin--TX_R0502495-2?utm_source=zapply) |
@@ -90,13 +90,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Abbott** | Registered Nurse - Patient Educator (PRN) Immediate Openings - Lowell, ME; Houlton, ME | United States - Maine - Bangor | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Maine---Bangor/Registered-Nurse---Patient-Educator--PRN--Immediate-Openings---Lowell--ME_31165039?utm_source=zapply) |
 | **LabCorp** | Phlebotomist PRN | Johnson City TN | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Johnson-City-TN/Phlebotomist-PRN_2643432?utm_source=zapply) |
 | **LabCorp** | Phlebotomist PRN | Winston Salem NC | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Winston-Salem-NC/Phlebotomist-PRN_2644733?utm_source=zapply) |
+| **Arkansas Children's** | Patient Care Technician | Little Rock, R0025135 | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Patient-Care-Technician_R0025135?utm_source=zapply) |
 | **Boys Town** | Advanced Practice RN - Pediatric Surgery Clinic- Part Time | Omaha, NE | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Advanced-Practice-RN---Pediatric-Surgery-Clinic--Part-Time_REQ-2026-9309-1?utm_source=zapply) |
 | **Cigna** | RN-Onsite Care Coordinator Nurse- LaCrosse, WI | United States Work at Home | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/RN-Onsite-Care-Coordinator-Nurse--LaCrosse--WI_26014156?utm_source=zapply) |
 | **Kroger** | Patient Care Technician | Franklin, IN, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266624?utm_source=zapply) |
 | **Broadridge** | Occupational RN | Edgewood, NY | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Edgewood-NY/Occupational-RN_JR1088497?utm_source=zapply) |
+| **Arkansas Children's** | RN PRN Hematology/Oncology Clinic | Little Rock, R0025036 | First seen 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/RN-PRN-Hematology-Oncology-Clinic_R0025036?utm_source=zapply) |
 | **Kroger** | Patient Care Technician | Parker, CO, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261998?utm_source=zapply) |
 | **Humana** | Home Health Registered Nurse | Asheville, North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-440645/Home-Health-Registered-Nurse?utm_source=zapply) |
 | **Humana** | Home Health Baylor Registered Nurse | Fort Smith, Arkansas | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-441176/Home-Health-Baylor-Registered-Nurse?utm_source=zapply) |
+| **Arkansas Children's** | Workforce Flex RN | Little Rock, R0023497 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Seasonal-RN_R0023497?utm_source=zapply) |
 | **Cigna** | Bilingual LVN | Clinic - Schlumberger | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Clinic---Schlumberger---7220-I-20-Frontage---Midland-TX/Bilingual-LVN_26015508?utm_source=zapply) |
 | **Wash U** | RN Clinical Nurse Coordinator - Psychiatry | Washington University Medical | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/RN-Clinical-Nurse-Coordinator---Psychiatry_JR99429?utm_source=zapply) |
 | **MedVet** | Internal Medicine Registered Veterinary Technician | Worthington, Ohio | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.jobvite.com/medvet/job/oSfgBfwI?utm_source=zapply) |
@@ -234,11 +237,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Walmart** | Pharmacy Manager | (USA) IL MARSHALL 00798 WM SUPER | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-IL-MARSHALL-00798-WM-SUPERCENTER/Pharmacy-Manager_R-2672354-1?utm_source=zapply) |
 | **Walmart** | Pharmacy Tech Certified Sam's | (USA) TX HARLINGEN 06269 SAM'S CLUB | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-TX-HARLINGEN-06269-SAMS-CLUB/Pharmacy-Tech-Certified-Sam-s_R-2751102?utm_source=zapply) |
 | **Walmart** | Pharmacy Manager - 74 | (USA) AR OSCEOLA 00074 WM SUPER | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-OSCEOLA-00074-WM-SUPERCENTER/Pharmacy-Manager---74_R-2750958?utm_source=zapply) |
+| **Fresenius Medical Care** | Master Social Worker - MSW | Mount Pleasant, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mount-Pleasant-TX/Master-Social-Worker---MSW_R0270810?utm_source=zapply) |
+| **Fresenius Medical Care** | Master Social Worker - MSW | Mineola, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Master-Social-Worker_R0270809?utm_source=zapply) |
 | **CVS Health** | Medical Social Worker - LMSW | VA - Portsmouth | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/VA---Portsmouth/Medical-Social-Worker---LMSW_R1056612-1?utm_source=zapply) |
 | **CVS Health** | Pharmacy Resident - Managed Care TX | TX - Irving | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Irving/Pharmacy-Resident---Managed-Care-TX_R1052113?utm_source=zapply) |
 | **CVS Health** | Pharmacy Resident - Community ME | ME - Portland | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/ME---Portland/Pharmacy-Resident---Community-ME_R1059860?utm_source=zapply) |
-| **Fresenius Medical Care** | Master Social Worker - MSW | Mount Pleasant, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mount-Pleasant-TX/Master-Social-Worker---MSW_R0270810?utm_source=zapply) |
-| **Fresenius Medical Care** | Master Social Worker - MSW | Mineola, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Mineola-TX/Master-Social-Worker_R0270809?utm_source=zapply) |
 | **Thermo Fisher Scientific** | FSP-ACRA | Wilmington, North Carolina, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Wilmington-North-Carolina-USA/FSP-ACRA_R-01377043?utm_source=zapply) |
 | **Teledyne** | Optical Instrumentation Technician | Acton, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Acton-MA/Optical-Instrumentation-Technician_REQ38731?utm_source=zapply) |
 | **Cigna** | Pharmacy Technician Associate Representative- Accredo | Tempe, AZ | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Tempe-AZ/Pharmacy-Technician-Associate-Representative--Accredo_26013739-1?utm_source=zapply) |
@@ -273,6 +276,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **NREL** | Postdoctoral Researcher - Uncertainty Quantification and Prediction Reliability | Golden, CO | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher-in-uncertainty-quantification-and-prediction-reliability_R14603?utm_source=zapply) |
 | **CACI** | Optician | Danbury, CT, US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optician_336236-1?utm_source=zapply) |
 | **Cardinal Health** | Nuclear Pharmacy Technician | Highland, IN | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/IN-Highland-Nucl-Pharm-16/Nuclear-Pharmacy-Technician_20193146?utm_source=zapply) |
+| **Arkansas Children's** | Clinical Laboratory Assistant I | Little Rock, R0025137 | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Clinical-Laboratory-Assistant-I_R0025137?utm_source=zapply) |
 | **Eurofins** | Sample Accessioner (no experience needed) | Fairfield, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169253949?utm_source=zapply) |
 | **Eurofins** | Lab Accessioner | Fairfield, OH | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169246209?utm_source=zapply) |
 | **Danaher** | Clinical Applications Specialist- Dallas | Dallas, Texas, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Dallas-Texas-United-States/Clinical-Applications-Specialist--Dallas_R1313928?utm_source=zapply) |
@@ -297,6 +301,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Humana** | Medical Assistant | Brownsville, Texas | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-439905/Medical-Assistant?utm_source=zapply) |
 | **Humana** | Primary Care Physician | Fort Worth, Texas | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.humana.com/us/en/job/R-432708/Primary-Care-Physician?utm_source=zapply) |
 | **Johnson & Johnson** | Clinical Account Specialist (New City, NY) – Johnson & Johnson MedTech, Neurovascular | New City, New York, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/New-City-New-York-United-States/Clinical-Account-Specialist--New-City--NY----Johnson---Johnson-MedTech--Neurovascular_R-117619-2?utm_source=zapply) |
+| **Arkansas Children's** | Seasonal RRT | Little Rock, R0024425 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Seasonal-RRT_R0024425?utm_source=zapply) |
+| **Arkansas Children's** | Child Life Specialist I | Little Rock, R0024666 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Child-Life-Specialist-I_R0024666?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Comparative Medicine Manager | 5005 - Vertex US - San Diego | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/5005---Vertex-US---San-Diego/Comparative-Medicine-Manager_REQ-30042?utm_source=zapply) |
 | **Ratio Therapeutics, Inc.** | Your Desired Role | Boston, Massachusetts | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ratiotx.bamboohr.com/careers/32?utm_source=zapply) |
 | **Cardinal Health** | Pharmacy Technician | Albany, NY | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/NY-Albany-Nucl-Pharm-34/Pharmacy-Technician_20193155-1?utm_source=zapply) |
@@ -327,9 +333,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Gilead Sciences** | Cell Therapy Specialist I | United States - Maryland -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---Maryland---Frederick/Cell-Therapy-Specialist-I_R0057117-3?utm_source=zapply) |
 | **NVIDIA** | Postdoctoral Researcher, Quantum Simulation and AI Research - New College Grad 2027 | CA Santa Clara | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089?utm_source=zapply) |
 | **Globus Medical** | Associate Interventional Specialist (Eugene, OR) | Oregon | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Oregon/Associate-Interventional-Specialist--Eugene--OR-_JR108513?utm_source=zapply) |
-| **WSP** | Consultant, Biologist | Anchorage, AK, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101693?utm_source=zapply) |
-| **Danaher** | Clinical Applications Specialist- Dallas or Oklahoma City | Oklahoma City, Oklahoma | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.danaher.com/global/en/job/DANAGLOBALR1313928EXTERNALENGLOBAL/Clinical-Applications-Specialist-Dallas?utm_source=zapply) |
-| **University of Miami** | Medical Assistant 1 | Miami, Florida | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.miami.edu/us/en/job/R100098622/Medical-Assistant-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -416,7 +419,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 3623 current opportunities from 78 companies**
+**🎯 3637 current opportunities from 79 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
